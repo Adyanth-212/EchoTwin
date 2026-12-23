@@ -1,0 +1,76 @@
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     8.86%     128.8MiB / 7.649GiB   1.64%     1.56MB / 709kB    65.9MB / 0B      21
+ce46df54b184   echotwin-issue18-postgres-1    4.87%     95.09MiB / 7.649GiB   1.21%     5.76MB / 12.9MB   27.6MB / 121MB   10
+3b37b976851b   echotwin-issue18-mosquitto-1   0.08%     3.246MiB / 7.649GiB   0.04%     390kB / 364kB     8.05MB / 0B      1
+Sample: 2026-12-23T19:05:29.8349367Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.11%     128.9MiB / 7.649GiB   1.65%     2.38MB / 1.05MB   65.9MB / 0B   21
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.004MiB / 7.649GiB   0.04%     413kB / 385kB     8.05MB / 0B   1
+Sample: 2026-12-23T19:05:42.0267256Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.20%     129MiB / 7.649GiB     1.65%     2.39MB / 1.05MB   66.7MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.08%     3.246MiB / 7.649GiB   0.04%     419kB / 391kB     8.05MB / 0B   1
+Sample: 2026-12-23T19:05:54.2069394Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     10.34%    129.2MiB / 7.649GiB   1.65%     2.39MB / 1.05MB   66.7MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.03%     3MiB / 7.649GiB       0.04%     423kB / 395kB     8.05MB / 0B   1
+Sample: 2026-12-23T19:06:05.4020229Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.15%     125.3MiB / 7.649GiB   1.60%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     2.699MiB / 7.649GiB   0.03%     427kB / 399kB    8.05MB / 0B   1
+Sample: 2026-12-23T19:06:17.5698422Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.13%     128.1MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.391MiB / 7.649GiB   0.04%     433kB / 405kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:06:29.7338275Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.16%     128.3MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.43MiB / 7.649GiB    0.04%     435kB / 405kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:06:41.9389719Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.16%     128.4MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.06%     3.699MiB / 7.649GiB   0.05%     439kB / 406kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:06:54.0922937Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     10.40%    128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.402MiB / 7.649GiB   0.04%     442kB / 407kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:07:05.2906247Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.15%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.05%     3.402MiB / 7.649GiB   0.04%     445kB / 407kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:07:17.4585055Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.16%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.504MiB / 7.649GiB   0.04%     450kB / 408kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:07:29.6308947Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.14%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.05%     3.465MiB / 7.649GiB   0.04%     452kB / 409kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:07:40.8269268Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.12%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.06%     3.711MiB / 7.649GiB   0.05%     457kB / 410kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:07:53.0368270Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     11.59%    128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.457MiB / 7.649GiB   0.04%     460kB / 411kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:08:05.1960317Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.12%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   4.03%     3.746MiB / 7.649GiB   0.05%     462kB / 411kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:08:16.3620200Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.16%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.05%     3.73MiB / 7.649GiB    0.05%     466kB / 412kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:08:28.5387529Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.14%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.488MiB / 7.649GiB   0.04%     469kB / 412kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:08:39.7518120Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     0.14%     128.5MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.04%     3.492MiB / 7.649GiB   0.04%     472kB / 413kB    9.77MB / 0B   1
+Sample: 2026-12-23T19:08:51.9176692Z
+CONTAINER ID   NAME                           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O     PIDS
+c7ad7396c3c4   echotwin-issue18-fastapi-1     10.91%    128.6MiB / 7.649GiB   1.64%     2.4MB / 1.06MB   73.5MB / 0B   20
+3b37b976851b   echotwin-issue18-mosquitto-1   0.05%     3.484MiB / 7.649GiB   0.04%     476kB / 414kB    9.77MB / 0B   1

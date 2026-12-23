@@ -1,0 +1,186 @@
+mosquitto-1  | 2026-12-23T17:52:48.921707143Z 1798048368: Info: running mosquitto as user: mosquitto.
+mosquitto-1  | 2026-12-23T17:52:48.921765538Z 1798048368: mosquitto version 2.1.4 starting
+mosquitto-1  | 2026-12-23T17:52:48.921769303Z 1798048368: Config loaded from /mosquitto/config/mosquitto.conf.
+mosquitto-1  | 2026-12-23T17:52:48.921770716Z 1798048368: Bridge support available.
+mosquitto-1  | 2026-12-23T17:52:48.921772010Z 1798048368: Persistence support available.
+mosquitto-1  | 2026-12-23T17:52:48.921773263Z 1798048368: TLS support available.
+mosquitto-1  | 2026-12-23T17:52:48.921774468Z 1798048368: TLS-PSK support available.
+mosquitto-1  | 2026-12-23T17:52:48.921775737Z 1798048368: Websockets support available.
+mosquitto-1  | 2026-12-23T17:52:48.922013247Z 1798048368: Opening ipv4 listen socket on port 1883.
+mosquitto-1  | 2026-12-23T17:52:48.922295413Z 1798048368: Opening ipv6 listen socket on port 1883.
+mosquitto-1  | 2026-12-23T17:52:48.922307209Z 1798048368: mosquitto version 2.1.4 running
+mosquitto-1  | 2026-12-23T17:52:58.982626035Z 1798048378: New connection from ::1:43732 on port 1883.
+mosquitto-1  | 2026-12-23T17:52:58.983109926Z 1798048378: New client connected from ::1:43732 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:52:59.023716275Z 1798048379: Client healthcheck [::1:43732] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:01.904627317Z 1798048381: New connection from 172.18.0.4:52789 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:01.904656671Z 1798048381: New client connected from 172.18.0.4:52789 as echotwin-backend (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:09.072689789Z 1798048389: New connection from ::1:39386 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:09.073101981Z 1798048389: New client connected from ::1:39386 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:09.115892430Z 1798048389: Client healthcheck [::1:39386] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:19.165970414Z 1798048399: New connection from ::1:45084 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:19.166338979Z 1798048399: New client connected from ::1:45084 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:19.207966993Z 1798048399: Client healthcheck [::1:45084] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:29.261548894Z 1798048409: New connection from ::1:54662 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:29.262130896Z 1798048409: New client connected from ::1:54662 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:29.303947287Z 1798048409: Client healthcheck [::1:54662] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:31.224862802Z 1798048411: New connection from 172.18.0.1:41652 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:31.230812193Z 1798048411: New client connected from 172.18.0.1:41652 as auto-ACC18077-4BB8-D7E1-7063-5FA79A9C48F4 (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:31.234540904Z 1798048411: Client auto-ACC18077-4BB8-D7E1-7063-5FA79A9C48F4 [172.18.0.1:41652] disconnected.
+mosquitto-1  | 2026-12-23T17:53:39.353332445Z 1798048419: New connection from ::1:59858 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:39.353831272Z 1798048419: New client connected from ::1:59858 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:39.395906197Z 1798048419: Client healthcheck [::1:59858] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:49.442312517Z 1798048429: New connection from ::1:42518 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:49.442564960Z 1798048429: New client connected from ::1:42518 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:49.484025039Z 1798048429: Client healthcheck [::1:42518] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:59.532451462Z 1798048439: New connection from ::1:45312 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:59.532799024Z 1798048439: New client connected from ::1:45312 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:59.575935986Z 1798048439: Client healthcheck [::1:45312] disconnected: connection closed by client.
+postgres-1   | 2026-12-23T17:52:48.638826938Z The files belonging to this database system will be owned by user "postgres".
+postgres-1   | 2026-12-23T17:52:48.639090766Z This user must also own the server process.
+postgres-1   | 2026-12-23T17:52:48.639097540Z 
+postgres-1   | 2026-12-23T17:52:48.639224187Z The database cluster will be initialized with locale "en_US.utf8".
+postgres-1   | 2026-12-23T17:52:48.639234927Z The default database encoding has accordingly been set to "UTF8".
+postgres-1   | 2026-12-23T17:52:48.639236601Z The default text search configuration will be set to "english".
+postgres-1   | 2026-12-23T17:52:48.639238129Z 
+postgres-1   | 2026-12-23T17:52:48.639253360Z Data page checksums are disabled.
+postgres-1   | 2026-12-23T17:52:48.639256340Z 
+postgres-1   | 2026-12-23T17:52:48.639299615Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+postgres-1   | 2026-12-23T17:52:48.645415328Z creating subdirectories ... ok
+postgres-1   | 2026-12-23T17:52:48.646398507Z selecting dynamic shared memory implementation ... posix
+postgres-1   | 2026-12-23T17:52:48.668754657Z selecting default "max_connections" ... 100
+postgres-1   | 2026-12-23T17:52:48.696278647Z selecting default "shared_buffers" ... 128MB
+postgres-1   | 2026-12-23T17:52:48.734807334Z selecting default time zone ... UTC
+postgres-1   | 2026-12-23T17:52:48.735721941Z creating configuration files ... ok
+postgres-1   | 2026-12-23T17:52:48.901018361Z running bootstrap script ... ok
+postgres-1   | 2026-12-23T17:52:49.128407482Z sh: locale: not found
+postgres-1   | 2026-12-23T17:52:49.128475691Z 2026-12-23 17:52:49.128 UTC [35] WARNING:  no usable system locales were found
+postgres-1   | 2026-12-23T17:52:49.579478383Z performing post-bootstrap initialization ... ok
+postgres-1   | 2026-12-23T17:52:50.946973581Z initdb: warning: enabling "trust" authentication for local connections
+fastapi-1    | 2026-12-23T17:53:01.833687023Z INFO:     Started server process [1]
+fastapi-1    | 2026-12-23T17:53:01.833741317Z INFO:     Waiting for application startup.
+fastapi-1    | 2026-12-23T17:53:01.905328561Z INFO:     Application startup complete.
+fastapi-1    | 2026-12-23T17:53:01.906411435Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+fastapi-1    | 2026-12-23T17:53:09.918548437Z MQTT listener connected, reason code: Success
+fastapi-1    | 2026-12-23T17:53:09.918592371Z INFO:     127.0.0.1:46552 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:20.042308862Z INFO:     127.0.0.1:45664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:30.201862949Z INFO:     127.0.0.1:47528 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:30.565968979Z INFO:     172.18.0.1:56670 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:30.705838838Z INFO:     172.18.0.1:56676 - "GET /db-health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:31.434261379Z INFO:     172.18.0.1:56686 - "GET /sensor-readings?limit=500 HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:31.450898111Z INFO:     172.18.0.1:56694 - "GET /room-status HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:40.334448304Z INFO:     127.0.0.1:47836 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:53:50.468363297Z INFO:     127.0.0.1:43568 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T17:54:00.602985451Z INFO:     127.0.0.1:45220 - "GET /health HTTP/1.1" 200 OK
+postgres-1   | 2026-12-23T17:52:50.946999459Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+postgres-1   | 2026-12-23T17:52:50.947043520Z syncing data to disk ... ok
+postgres-1   | 2026-12-23T17:52:50.947052095Z 
+postgres-1   | 2026-12-23T17:52:50.947053125Z 
+postgres-1   | 2026-12-23T17:52:50.947053964Z Success. You can now start the database server using:
+postgres-1   | 2026-12-23T17:52:50.947055693Z 
+postgres-1   | 2026-12-23T17:52:50.947056515Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+postgres-1   | 2026-12-23T17:52:50.947057474Z 
+postgres-1   | 2026-12-23T17:52:50.993640683Z waiting for server to start....2026-12-23 17:52:50.993 UTC [41] LOG:  starting PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1   | 2026-12-23T17:52:50.997180841Z 2026-12-23 17:52:50.996 UTC [41] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+postgres-1   | 2026-12-23T17:52:51.018171640Z 2026-12-23 17:52:51.017 UTC [44] LOG:  database system was shut down at 2026-12-23 17:52:49 UTC
+postgres-1   | 2026-12-23T17:52:51.024846817Z 2026-12-23 17:52:51.024 UTC [41] LOG:  database system is ready to accept connections
+postgres-1   | 2026-12-23T17:52:51.025847778Z 2026-12-23 17:52:51.025 UTC [47] LOG:  TimescaleDB background worker launcher connected to shared catalogs
+postgres-1   | 2026-12-23T17:52:51.067329877Z  done
+postgres-1   | 2026-12-23T17:52:51.067348450Z server started
+postgres-1   | 2026-12-23T17:52:51.283353335Z CREATE DATABASE
+postgres-1   | 2026-12-23T17:52:51.284030693Z 
+postgres-1   | 2026-12-23T17:52:51.284039071Z 
+postgres-1   | 2026-12-23T17:52:51.284048552Z /usr/local/bin/docker-entrypoint.sh: sourcing /docker-entrypoint-initdb.d/000_install_timescaledb.sh
+postgres-1   | 2026-12-23T17:52:51.568359344Z CREATE EXTENSION
+postgres-1   | 2026-12-23T17:52:51.887862715Z CREATE EXTENSION
+postgres-1   | 2026-12-23T17:52:51.887891593Z 2026-12-23 17:52:51.887 UTC [65] ERROR:  background worker "TimescaleDB Background Worker Scheduler for database 1" trying to connect to template database, exiting
+postgres-1   | 2026-12-23T17:52:52.146686441Z CREATE EXTENSION
+postgres-1   | 2026-12-23T17:52:52.147197866Z 
+postgres-1   | 2026-12-23T17:52:52.147206759Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001-schema.sql
+postgres-1   | 2026-12-23T17:52:52.157018767Z psql:/docker-entrypoint-initdb.d/001-schema.sql:1: NOTICE:  extension "timescaledb" already exists, skipping
+postgres-1   | 2026-12-23T17:52:52.157025235Z CREATE EXTENSION
+postgres-1   | 2026-12-23T17:52:52.176139947Z CREATE TABLE
+postgres-1   | 2026-12-23T17:52:52.187544920Z CREATE TABLE
+postgres-1   | 2026-12-23T17:52:52.192707504Z       create_hypertable       
+postgres-1   | 2026-12-23T17:52:52.192731064Z ------------------------------
+postgres-1   | 2026-12-23T17:52:52.192732849Z  (1,public,sensor_readings,t)
+postgres-1   | 2026-12-23T17:52:52.192734229Z (1 row)
+postgres-1   | 2026-12-23T17:52:52.192735929Z 
+postgres-1   | 2026-12-23T17:52:52.195488723Z CREATE INDEX
+postgres-1   | 2026-12-23T17:52:52.202891430Z  add_retention_policy 
+postgres-1   | 2026-12-23T17:52:52.202920736Z ----------------------
+postgres-1   | 2026-12-23T17:52:52.202922524Z                  1000
+postgres-1   | 2026-12-23T17:52:52.202941275Z (1 row)
+postgres-1   | 2026-12-23T17:52:52.202943162Z 
+postgres-1   | 2026-12-23T17:52:52.208561636Z CREATE TABLE
+postgres-1   | 2026-12-23T17:52:52.211660709Z    create_hypertable    
+postgres-1   | 2026-12-23T17:52:52.211691158Z ------------------------
+postgres-1   | 2026-12-23T17:52:52.211692969Z  (2,public,cv_events,t)
+postgres-1   | 2026-12-23T17:52:52.211694387Z (1 row)
+postgres-1   | 2026-12-23T17:52:52.211696144Z 
+postgres-1   | 2026-12-23T17:52:52.214484225Z CREATE INDEX
+postgres-1   | 2026-12-23T17:52:52.222273683Z  add_retention_policy 
+postgres-1   | 2026-12-23T17:52:52.222296751Z ----------------------
+postgres-1   | 2026-12-23T17:52:52.222297732Z                  1001
+postgres-1   | 2026-12-23T17:52:52.222298614Z (1 row)
+postgres-1   | 2026-12-23T17:52:52.222299936Z 
+postgres-1   | 2026-12-23T17:52:52.226223671Z CREATE TABLE
+postgres-1   | 2026-12-23T17:52:52.227450449Z 
+postgres-1   | 2026-12-23T17:52:52.227473237Z 
+postgres-1   | 2026-12-23T17:52:52.227475153Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001_timescaledb_tune.sh
+postgres-1   | 2026-12-23T17:52:52.233612134Z [37;1mUsing postgresql.conf at this path:
+postgres-1   | 2026-12-23T17:52:52.233637549Z [0m/var/lib/postgresql/data/postgresql.conf
+postgres-1   | 2026-12-23T17:52:52.233638737Z 
+postgres-1   | 2026-12-23T17:52:52.239483795Z shared_buffers = 1958MB
+postgres-1   | 2026-12-23T17:52:52.239497782Z [37;1mWriting backup to:
+postgres-1   | 2026-12-23T17:52:52.239501782Z effective_cache_size = 5874MB
+postgres-1   | 2026-12-23T17:52:52.239507756Z maintenance_work_mem = 1002523kB
+postgres-1   | 2026-12-23T17:52:52.239506661Z [0m/tmp/timescaledb_tune.backup202612231752
+postgres-1   | 2026-12-23T17:52:52.239509768Z 
+postgres-1   | 2026-12-23T17:52:52.239508693Z work_mem = 7832kB
+postgres-1   | 2026-12-23T17:52:52.239510732Z [37;1mRecommendations based on 7.65 GB of available memory and 8 CPUs for PostgreSQL 17
+postgres-1   | 2026-12-23T17:52:52.239512429Z timescaledb.max_background_workers = 16
+postgres-1   | 2026-12-23T17:52:52.239515678Z max_worker_processes = 27
+postgres-1   | 2026-12-23T17:52:52.239516586Z max_parallel_workers_per_gather = 4
+postgres-1   | 2026-12-23T17:52:52.239517460Z max_parallel_workers = 8
+postgres-1   | 2026-12-23T17:52:52.239518312Z wal_buffers = 16MB
+postgres-1   | 2026-12-23T17:52:52.239519167Z min_wal_size = 512MB
+postgres-1   | 2026-12-23T17:52:52.239520010Z default_statistics_target = 100
+postgres-1   | 2026-12-23T17:52:52.239520864Z random_page_cost = 1.1
+postgres-1   | 2026-12-23T17:52:52.239521731Z checkpoint_completion_target = 0.9
+postgres-1   | 2026-12-23T17:52:52.239522910Z max_locks_per_transaction = 128
+postgres-1   | 2026-12-23T17:52:52.239523748Z autovacuum_max_workers = 10
+postgres-1   | 2026-12-23T17:52:52.239524578Z autovacuum_naptime = 10
+postgres-1   | 2026-12-23T17:52:52.239528502Z default_toast_compression = lz4
+postgres-1   | 2026-12-23T17:52:52.239529361Z jit = off
+postgres-1   | 2026-12-23T17:52:52.239530333Z effective_io_concurrency = 256
+postgres-1   | 2026-12-23T17:52:52.239531188Z timescaledb.last_tuned = '2026-12-23T17:52:52Z'
+postgres-1   | 2026-12-23T17:52:52.239532100Z timescaledb.last_tuned_version = '0.19.1'
+postgres-1   | 2026-12-23T17:52:52.240147405Z [0m[37;1mSaving changes to: /var/lib/postgresql/data/postgresql.conf
+postgres-1   | 2026-12-23T17:52:52.240153150Z [0m[37;1mRestart PostgreSQL to apply the modified configuration
+postgres-1   | 2026-12-23T17:52:52.241526801Z 
+postgres-1   | 2026-12-23T17:52:52.242218209Z waiting for server to shut down....2026-12-23 17:52:52.242 UTC [41] LOG:  received fast shutdown request
+postgres-1   | 2026-12-23T17:52:52.291343975Z 2026-12-23 17:52:52.291 UTC [41] LOG:  aborting any active transactions
+postgres-1   | 2026-12-23T17:52:52.294273152Z 2026-12-23 17:52:52.291 UTC [59] FATAL:  terminating background worker "TimescaleDB Background Worker Scheduler" due to administrator command
+postgres-1   | 2026-12-23T17:52:52.294308094Z 2026-12-23 17:52:52.291 UTC [68] FATAL:  terminating background worker "TimescaleDB Background Worker Scheduler" due to administrator command
+postgres-1   | 2026-12-23T17:52:52.294309640Z 2026-12-23 17:52:52.291 UTC [47] FATAL:  terminating background worker "TimescaleDB Background Worker Launcher" due to administrator command
+postgres-1   | 2026-12-23T17:52:52.294310931Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Launcher" (PID 47) exited with exit code 1
+postgres-1   | 2026-12-23T17:52:52.294312239Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "logical replication launcher" (PID 48) exited with exit code 1
+postgres-1   | 2026-12-23T17:52:52.294314416Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Scheduler" (PID 59) exited with exit code 1
+postgres-1   | 2026-12-23T17:52:52.294315645Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Scheduler" (PID 68) exited with exit code 1
+postgres-1   | 2026-12-23T17:52:52.301980466Z 2026-12-23 17:52:52.301 UTC [42] LOG:  shutting down
+postgres-1   | 2026-12-23T17:52:52.306365162Z 2026-12-23 17:52:52.306 UTC [42] LOG:  checkpoint starting: shutdown immediate
+postgres-1   | 2026-12-23T17:52:53.652779944Z .2026-12-23 17:52:53.652 UTC [90] FATAL:  the database system is shutting down
+postgres-1   | 2026-12-23T17:52:54.144219758Z 2026-12-23 17:52:54.143 UTC [42] LOG:  checkpoint complete: wrote 1790 buffers (10.9%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.320 s, sync=1.504 s, total=1.843 s; sync files=780, longest=0.335 s, average=0.002 s; distance=10324 kB, estimate=10324 kB; lsn=0/1F1AEB8, redo lsn=0/1F1AEB8
+postgres-1   | 2026-12-23T17:52:54.150268840Z 2026-12-23 17:52:54.149 UTC [41] LOG:  database system is shut down
+postgres-1   | 2026-12-23T17:52:54.247462724Z  done
+postgres-1   | 2026-12-23T17:52:54.247484618Z server stopped
+postgres-1   | 2026-12-23T17:52:54.248351671Z 
+postgres-1   | 2026-12-23T17:52:54.248362241Z PostgreSQL init process complete; ready for start up.
+postgres-1   | 2026-12-23T17:52:54.248364208Z 
+postgres-1   | 2026-12-23T17:52:54.316966569Z [0m2026-12-23 17:52:54.316 UTC [1] LOG:  starting PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1   | 2026-12-23T17:52:54.316984858Z 2026-12-23 17:52:54.316 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1   | 2026-12-23T17:52:54.316986372Z 2026-12-23 17:52:54.316 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1   | 2026-12-23T17:52:54.323168664Z 2026-12-23 17:52:54.322 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+postgres-1   | 2026-12-23T17:52:54.335630491Z 2026-12-23 17:52:54.335 UTC [94] LOG:  database system was shut down at 2026-12-23 17:52:54 UTC
+postgres-1   | 2026-12-23T17:52:54.387318994Z 2026-12-23 17:52:54.387 UTC [1] LOG:  database system is ready to accept connections
+postgres-1   | 2026-12-23T17:52:54.388804431Z 2026-12-23 17:52:54.388 UTC [97] LOG:  TimescaleDB background worker launcher connected to shared catalogs

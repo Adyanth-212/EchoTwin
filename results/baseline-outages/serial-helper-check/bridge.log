@@ -1,0 +1,22 @@
+[SIMULATION] ESP32 input arrives over a local TCP socket
+[SIMULATION] Existing bridge capture and MQTT code will run
+[MQTT CONNECTING] localhost:1883
+[LIVE] Serial socket://127.0.0.1:8765 at 115200 baud
+[LIVE] Local JSONL: C:\Users\vijay\Documents\EchoTwin\tmp\issue18-windows\results\baseline-outages\serial-helper-check\captures\20261223T192347Z_helper_check.jsonl
+[LIVE] Local CSV:   C:\Users\vijay\Documents\EchoTwin\tmp\issue18-windows\results\baseline-outages\serial-helper-check\captures\20261223T192347Z_helper_check.csv
+[LIVE] MQTT topic: echotwin/sensors/node_1
+[SERIAL CONNECTED] socket://127.0.0.1:8765
+[LIVE] sample=19 | AHT21=24.90C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=1 | invalid=0 | dropped=0 | mqtt=offline queued=0 total_queued=0 acked=0
+[MQTT CONNECTED] localhost:1883
+[LIVE] sample=20 | AHT21=24.00C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=2 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=8 acked=0
+[LIVE] sample=21 | AHT21=24.10C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=3 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=16 acked=8
+[LIVE] sample=22 | AHT21=24.20C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=4 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=24 acked=16
+[LIVE] sample=23 | AHT21=24.30C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=5 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=32 acked=24
+[LIVE] sample=24 | AHT21=24.40C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=6 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=40 acked=32
+[LIVE] sample=25 | AHT21=24.50C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=7 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=48 acked=40
+[LIVE] sample=26 | AHT21=24.60C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=8 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=56 acked=48
+[LIVE] sample=27 | AHT21=24.70C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=9 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=64 acked=56
+[LIVE] sample=28 | AHT21=24.80C/51.20% | eCO2=450ppm | surface=29.40C | vib_rms=0.0432m/s^2 | SW=1/trip=0/events=0/trans=0/H=993/L=0 | valid=10 | invalid=0 | dropped=0 | mqtt=connected queued=8 total_queued=72 acked=64
+[LIVE COMPLETE] valid=10 invalid=0 dropped=0 mqtt_queued=72 mqtt_acked=72
+JSONL: C:\Users\vijay\Documents\EchoTwin\tmp\issue18-windows\results\baseline-outages\serial-helper-check\captures\20261223T192347Z_helper_check.jsonl
+CSV:   C:\Users\vijay\Documents\EchoTwin\tmp\issue18-windows\results\baseline-outages\serial-helper-check\captures\20261223T192347Z_helper_check.csv
