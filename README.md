@@ -45,6 +45,7 @@ Video frames and calibrated person positions are served directly by the CV produ
 | Path | Purpose |
 | --- | --- |
 | `backend/app/` | FastAPI, MQTT ingestion, fusion, rules, trend, history, maintenance |
+| `backend/app/generator.py` | Repeatable load generator for benchmarks (see [Load generator](#load-generator)) |
 | `backend/docker-compose.yml` | Database, broker, API, optional maintenance services |
 | `backend/db/schema.sql` | Initial database setup; runtime startup also initializes schema |
 | `backend/models/isolation_forest.joblib` | Committed anomaly-model artifact |
@@ -406,6 +407,52 @@ Never set the integration-test switch against your live database. The audit of `
 - The demo web remote (`serve`, port 8090 by default) listens on all interfaces without authentication. Do not expose it publicly or leave it running accidentally.
 
 Use a separate rehearsal deployment, keep notifications in `dry_run`, and identify simulation explicitly to viewers. Run `python scripts/demo_trigger.py --list` to inspect scenarios; this script additionally needs `paho-mqtt` and `requests`. Do not use it as a read-only health check.
+
+## Load generator
+
+`backend/app/generator.py` simulates any number of sensor nodes for benchmarks. It sends repeatable data, writes down exactly what it sent, and records how long each message took. Later experiments compare that record with what the backend actually stored.
+
+Like the mocks, it **writes into the target backend's normal history**, so use a separate or throwaway deployment. Its `node_1` uses the same ID as the real ESP32 and lands in `corridor_a`: do not run it while that board is sending.
+
+```bash
+# From backend/, with backend/requirements.txt installed.
+python -m app.generator --nodes 3 --limit 60 --seed 42
+```
+
+| Option | Default | Meaning |
+| --- | --- | --- |
+| `--nodes N` | required | Number of simulated nodes, `node_1` … `node_N` |
+| `--limit N` / `--duration S` | one required | Snapshots per node. Both mean one snapshot per node per second, so `--duration 60` equals `--limit 60` |
+| `--seed N` | required | Decides every generated value. Same seed and options give the same data |
+| `--missing-rate P` | `0.0` | Chance (0–1) that a sensor reading is left out of a snapshot. Missing readings are omitted, never sent as 0 |
+| `--target mqtt\|http` | `mqtt` | `http` is a stub that sends nothing until `POST /v2/telemetry/batch` (#23) exists |
+| `--qos 0\|1\|2` | `0` | MQTT QoS for publishing |
+| `--broker-host`, `--broker-port` | `localhost`, `1883` | MQTT broker |
+| `--api-url` | `http://localhost:8000` | HTTP target (unused until #23) |
+| `--out-dir` | `runs` | Parent folder for run output (ignored by Git) |
+
+Each run writes a new folder, `runs/<UTC start>_seed<N>_<target>_n<nodes>/`, containing:
+
+- `manifest.jsonl`: one line per reading the generator meant to send, as `node_id, boot_id, sample_id, sensor, value, captured_at`. `captured_at` is seconds since the start of the run. The file contains no clock times, so the same options and seed always produce a byte-identical file; compare `sha256` hashes to check.
+- `timings.csv`: one row per message, with planned, started and finished times (seconds since start), `request_latency_ms` (started to finished) and `schedule_delay_ms` (planned to finished), plus a status: `done`, `failed`, `timeout`, `error: …` or `not_sent`.
+- `run.json`: everything needed to interpret or repeat the run: arguments, seed, commit and whether there were uncommitted changes, OS, CPU, RAM, disk, Docker engine and container limits, local/LAN/tailnet classification of the target, MQTT settings, the manifest hash and a results summary.
+
+How to read the numbers:
+
+- **Sending is open-loop.** Snapshot *k* is due at start + *k* seconds. A slow broker never delays later snapshots; any lateness shows up in `schedule_delay_ms` instead of quietly reducing the load.
+- **At QoS 0, "finished" means written to the network**, not confirmed by the broker. Neither QoS level means stored in Postgres: only comparing the manifest with `sensor_readings` shows that.
+- Timings use `time.perf_counter()`, a monotonic clock with sub-microsecond resolution. On Windows, `time.monotonic()` only updates every ~15.6 ms.
+
+The backend drops readings from nodes missing from its node-to-room mapping. To store more than `node_1`, set `LOADTEST_NODE_COUNT=N` in the root `.env` before starting the stack. That maps `node_2` … `node_N` to their own `loadtest_node_<n>` rooms, The dashboard only shows its configured `VITE_ROOM_ID`, and the maintenance watcher only checks `MAINTENANCE_ROOMS`, so neither picks them up. They do appear in the history API's room list and stay in the database until retention removes them. Leave it at `0` outside load tests.
+
+Every message also carries `sample_id` and `boot_id` (see `schemas/mqtt_and_ws.md`). The backend keeps them in `sensor_readings.raw_data`, so each manifest line can be matched to the row stored for it:
+
+```bash
+docker compose --env-file .env -f backend/docker-compose.yml exec postgres \
+  psql -U echotwin -d echotwin -c "SELECT node_id, raw_data->>'boot_id' AS boot_id, (raw_data->>'sample_id')::int AS sample_id, sensor, value FROM sensor_readings WHERE raw_data ? 'boot_id' ORDER BY node_id, sample_id, sensor;"
+```
+
+The generator's tests (`backend/tests/test_generator.py`) need no broker or database and run with the rest of the backend tests.
 
 ## Shutdown and restart
 
