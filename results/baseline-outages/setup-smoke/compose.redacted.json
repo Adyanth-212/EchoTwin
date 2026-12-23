@@ -1,0 +1,154 @@
+{
+  "name": "echotwin-issue18",
+  "networks": {
+    "default": {
+      "name": "echotwin-issue18_default",
+      "ipam": {}
+    }
+  },
+  "services": {
+    "fastapi": {
+      "restart": "unless-stopped",
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "COMPOSE_PROJECT_NAME": "echotwin-issue18",
+        "CORS_ALLOWED_ORIGINS": "http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173",
+        "FIRMWARE_LAPTOP_IP": "127.0.0.1",
+        "FRONTEND_IP": "127.0.0.1",
+        "MQTT_BROKER_HOST": "mosquitto",
+        "MQTT_BROKER_PORT": "1883",
+        "POSTGRES_DB": "echotwin",
+        "POSTGRES_HOST": "postgres",
+        "POSTGRES_PASSWORD": "[redacted]",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_USER": "echotwin",
+        "SENSOR_TIMESTAMP_FUTURE_TOLERANCE_SECONDS": "60",
+        "SENSOR_TIMESTAMP_MAX_AGE_SECONDS": "300",
+        "SERVER_IP": "127.0.0.1",
+        "TAILSCALE_OLLAMA_URL": ""
+      },
+      "networks": {
+        "default": null
+      },
+      "build": {
+        "context": "C:\\Users\\vijay\\Documents\\EchoTwin\\tmp\\issue18-windows\\backend",
+        "dockerfile": "Dockerfile"
+      },
+      "depends_on": {
+        "mosquitto": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "postgres": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
+        ],
+        "timeout": "5s",
+        "interval": "10s",
+        "retries": 10
+      },
+      "ports": [
+        {
+          "mode": "ingress",
+          "target": 8000,
+          "published": "8000",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "mosquitto": {
+      "restart": "unless-stopped",
+      "command": null,
+      "entrypoint": null,
+      "image": "eclipse-mosquitto:latest",
+      "networks": {
+        "default": null
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\vijay\\Documents\\EchoTwin\\tmp\\issue18-windows\\backend\\mosquitto\\mosquitto.conf",
+          "target": "/mosquitto/config/mosquitto.conf",
+          "bind": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "mosquitto_sub -t '$$SYS/#' -C 1 -i healthcheck -W 3 || exit 1"
+        ],
+        "timeout": "5s",
+        "interval": "10s",
+        "retries": 10
+      },
+      "ports": [
+        {
+          "mode": "ingress",
+          "target": 1883,
+          "published": "1883",
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "postgres": {
+      "restart": "unless-stopped",
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_DB": "echotwin",
+        "POSTGRES_PASSWORD": "[redacted]",
+        "POSTGRES_USER": "echotwin"
+      },
+      "image": "timescale/timescaledb:latest-pg17",
+      "networks": {
+        "default": null
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "postgres_data",
+          "target": "/var/lib/postgresql/data",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\vijay\\Documents\\EchoTwin\\tmp\\issue18-windows\\backend\\db\\schema.sql",
+          "target": "/docker-entrypoint-initdb.d/001-schema.sql",
+          "read_only": true,
+          "bind": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U echotwin -d echotwin"
+        ],
+        "timeout": "5s",
+        "interval": "5s",
+        "retries": 10
+      },
+      "ports": [
+        {
+          "mode": "ingress",
+          "target": 5432,
+          "published": "5432",
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "postgres_data": {
+      "name": "echotwin-issue18_postgres_data"
+    }
+  }
+}

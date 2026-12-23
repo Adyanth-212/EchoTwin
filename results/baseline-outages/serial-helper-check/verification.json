@@ -1,0 +1,9 @@
+{
+  "capture_file": "results\\baseline-outages\\serial-helper-check\\captures\\20261223T192347Z_helper_check.jsonl",
+  "simulated_records_captured": 10,
+  "connected_records": 9,
+  "readings_queued_while_connected": 72,
+  "matched_stored_readings": 72,
+  "serial_transport": "pyserial socket://127.0.0.1:8765",
+  "bridge": "existing serial_to_mqtt.run_bridge, with the Serial factory adapted to pyserial TCP transport"
+}
