@@ -21,13 +21,30 @@ Topic: `echotwin/sensors/<node_id>`
   "node_id": "string",
   "sensor": "string",
   "value": "number",
-  "timestamp": "ISO8601 string"
+  "timestamp": "ISO8601 string",
+  "sample_id": "integer (optional)",
+  "boot_id": "string (optional)"
 }
 ```
 
 Field notes:
 
 - `node_id` — identifies the physical ESP32 board, e.g. `"node_1"`.
+- `sample_id` and `boot_id` — optional identity fields. Together with
+  `node_id` and `sensor` they name one reading uniquely, so stored data can be
+  checked against what was sent and duplicates can be told apart from new
+  readings.
+  - `sample_id` counts snapshots from 0 and goes up by 1 per sample cycle.
+    Every reading from the same cycle shares it. It restarts at 0 when the
+    device reboots.
+  - `boot_id` is chosen once per device start-up, e.g. `"049615bf"`, so a
+    restarted `sample_id` is not mistaken for a repeat of an earlier one.
+  - Currently sent only by the load generator (`backend/app/generator.py`).
+    The ESP32 counts `sample_id` on its serial output, but the serial bridge
+    and firmware MQTT path do not send either field yet.
+  - The backend does not validate these fields: it accepts messages with or
+    without them and keeps the whole payload, including these fields, in
+    `sensor_readings.raw_data`.
 - `sensor` — one of the fixed sensor names below. One MQTT message reports
   exactly one sensor reading (the ESP32 publishes one message per sensor
   per sample cycle, not one combined blob).

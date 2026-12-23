@@ -85,3 +85,11 @@ if not DATABASE_URL:
 NODE_ID_TO_ROOM_ID = {
     "node_1": "corridor_a",
 }
+
+# Load testing only (app/generator.py). With LOADTEST_NODE_COUNT=N, simulated
+# node_2 ... node_N each get their own loadtest_node_<n> room, so their data
+# is stored instead of dropped and never lands in a real room. node_1 keeps
+# its real mapping. Default 0 leaves the mapping above unchanged.
+LOADTEST_NODE_COUNT = int(os.environ.get("LOADTEST_NODE_COUNT", "0"))
+for _number in range(2, LOADTEST_NODE_COUNT + 1):
+    NODE_ID_TO_ROOM_ID.setdefault("node_" + str(_number), "loadtest_node_" + str(_number))
