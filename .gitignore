@@ -36,3 +36,6 @@ frontend/public/scans/*
 
 # PlatformIO
 esp32-firmware/.pio/
+
+# Load generator output (manifests, run metadata, timings)
+runs/
