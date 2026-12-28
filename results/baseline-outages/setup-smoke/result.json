@@ -1,0 +1,145 @@
+{
+  "source_commit": "e378170fca39d03f8cd0dbdf384a6cabb87bb8ee",
+  "source_tag": "baseline-v1-windows-issue18",
+  "checked_at_utc": "2026-12-23T17:53:31.456047+00:00",
+  "attempted_readings": 8,
+  "matched_stored_readings": 8,
+  "publisher": "existing mock builder with paho publish.multiple, QoS 0",
+  "messages": [
+    {
+      "node_id": "node_1",
+      "sensor": "temperature",
+      "value": 20.12,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "humidity",
+      "value": 41.76,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "eco2",
+      "value": 450.24,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "tvoc",
+      "value": 34.64,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "aqi",
+      "value": 1.9,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "surface_temp",
+      "value": 23.46,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "vibration_magnitude",
+      "value": 0.94,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    },
+    {
+      "node_id": "node_1",
+      "sensor": "vibration_trip",
+      "value": 0,
+      "timestamp": "2026-12-23T17:53:31.203932+00:00"
+    }
+  ],
+  "stored_readings": [
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "temperature",
+      "value": 20.12
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "humidity",
+      "value": 41.76
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "eco2",
+      "value": 450.24
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "tvoc",
+      "value": 34.64
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "aqi",
+      "value": 1.9
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "surface_temp",
+      "value": 23.46
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "vibration_magnitude",
+      "value": 0.94
+    },
+    {
+      "time": "2026-12-23T17:53:31.203932+00:00",
+      "node_id": "node_1",
+      "room_id": "corridor_a",
+      "sensor": "vibration_trip",
+      "value": 0.0
+    }
+  ],
+  "room_status": [
+    {
+      "room_id": "corridor_a",
+      "timestamp": "2026-12-23T17:53:31.374896+00:00",
+      "status": "green",
+      "source": "sensor",
+      "sensors": {
+        "aqi": 1.9,
+        "eco2": 450.24,
+        "tvoc": 34.64,
+        "humidity": 41.76,
+        "temperature": 20.12,
+        "surface_temp": 23.46,
+        "vibration_trip": false,
+        "occupancy_count": null,
+        "vibration_magnitude": 0.94
+      },
+      "anomaly": {
+        "score": -0.001,
+        "is_anomaly": false,
+        "top_features": []
+      },
+      "trend": {
+        "metric": null,
+        "time_to_threshold_minutes": null
+      },
+      "suggestions": []
+    }
+  ]
+}

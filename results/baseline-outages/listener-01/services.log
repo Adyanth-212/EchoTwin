@@ -1,0 +1,1505 @@
+postgres-1  | 2026-12-23T17:52:48.638826938Z The files belonging to this database system will be owned by user "postgres".
+postgres-1  | 2026-12-23T17:52:48.639090766Z This user must also own the server process.
+postgres-1  | 2026-12-23T17:52:48.639097540Z 
+fastapi-1   | 2026-12-23T17:53:01.833687023Z INFO:     Started server process [1]
+postgres-1  | 2026-12-23T17:52:48.639224187Z The database cluster will be initialized with locale "en_US.utf8".
+fastapi-1   | 2026-12-23T17:53:01.833741317Z INFO:     Waiting for application startup.
+fastapi-1   | 2026-12-23T17:53:01.905328561Z INFO:     Application startup complete.
+fastapi-1   | 2026-12-23T17:53:01.906411435Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+postgres-1  | 2026-12-23T17:52:48.639234927Z The default database encoding has accordingly been set to "UTF8".
+fastapi-1   | 2026-12-23T17:53:09.918548437Z MQTT listener connected, reason code: Success
+fastapi-1   | 2026-12-23T17:53:09.918592371Z INFO:     127.0.0.1:46552 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:53:20.042308862Z INFO:     127.0.0.1:45664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:53:30.201862949Z INFO:     127.0.0.1:47528 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.639236601Z The default text search configuration will be set to "english".
+fastapi-1   | 2026-12-23T17:53:30.565968979Z INFO:     172.18.0.1:56670 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:53:30.705838838Z INFO:     172.18.0.1:56676 - "GET /db-health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.639238129Z 
+fastapi-1   | 2026-12-23T17:53:31.434261379Z INFO:     172.18.0.1:56686 - "GET /sensor-readings?limit=500 HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.639253360Z Data page checksums are disabled.
+postgres-1  | 2026-12-23T17:52:48.639256340Z 
+fastapi-1   | 2026-12-23T17:53:31.450898111Z INFO:     172.18.0.1:56694 - "GET /room-status HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.639299615Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+fastapi-1   | 2026-12-23T17:53:40.334448304Z INFO:     127.0.0.1:47836 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:53:50.468363297Z INFO:     127.0.0.1:43568 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.645415328Z creating subdirectories ... ok
+fastapi-1   | 2026-12-23T17:54:00.602985451Z INFO:     127.0.0.1:45220 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:54:10.715262898Z INFO:     127.0.0.1:51436 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.646398507Z selecting dynamic shared memory implementation ... posix
+postgres-1  | 2026-12-23T17:52:48.668754657Z selecting default "max_connections" ... 100
+fastapi-1   | 2026-12-23T17:54:20.856749806Z INFO:     127.0.0.1:50032 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:48.696278647Z selecting default "shared_buffers" ... 128MB
+postgres-1  | 2026-12-23T17:52:48.734807334Z selecting default time zone ... UTC
+postgres-1  | 2026-12-23T17:52:48.735721941Z creating configuration files ... ok
+postgres-1  | 2026-12-23T17:52:48.901018361Z running bootstrap script ... ok
+postgres-1  | 2026-12-23T17:52:49.128407482Z sh: locale: not found
+fastapi-1   | 2026-12-23T17:54:30.977243303Z INFO:     127.0.0.1:45302 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:49.128475691Z 2026-12-23 17:52:49.128 UTC [35] WARNING:  no usable system locales were found
+fastapi-1   | 2026-12-23T17:54:41.127397964Z INFO:     127.0.0.1:55238 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:49.579478383Z performing post-bootstrap initialization ... ok
+fastapi-1   | 2026-12-23T17:54:51.299671604Z INFO:     127.0.0.1:47362 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.946973581Z initdb: warning: enabling "trust" authentication for local connections
+fastapi-1   | 2026-12-23T17:55:01.456221319Z INFO:     127.0.0.1:54070 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:55:11.580788867Z INFO:     127.0.0.1:37470 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:55:21.696284398Z INFO:     127.0.0.1:50202 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.946999459Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+fastapi-1   | 2026-12-23T17:55:31.825081220Z INFO:     127.0.0.1:43998 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:55:41.931272911Z INFO:     127.0.0.1:60464 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:55:52.055050775Z INFO:     127.0.0.1:56144 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:56:02.184531351Z INFO:     127.0.0.1:48610 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:56:12.290160197Z INFO:     127.0.0.1:35480 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:56:22.396880428Z INFO:     127.0.0.1:54634 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947043520Z syncing data to disk ... ok
+fastapi-1   | 2026-12-23T17:56:32.511536409Z INFO:     127.0.0.1:53054 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947052095Z 
+fastapi-1   | 2026-12-23T17:56:42.623552689Z INFO:     127.0.0.1:44762 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:56:52.732501453Z INFO:     127.0.0.1:34110 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947053125Z 
+fastapi-1   | 2026-12-23T17:57:02.841113732Z INFO:     127.0.0.1:56946 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947053964Z Success. You can now start the database server using:
+fastapi-1   | 2026-12-23T17:57:12.947065230Z INFO:     127.0.0.1:38200 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947055693Z 
+fastapi-1   | 2026-12-23T17:57:23.058660413Z INFO:     127.0.0.1:53470 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:57:33.173256090Z INFO:     127.0.0.1:47936 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:57:43.281648665Z INFO:     127.0.0.1:39042 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947056515Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+fastapi-1   | 2026-12-23T17:57:53.384930178Z INFO:     127.0.0.1:38834 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:50.947057474Z 
+postgres-1  | 2026-12-23T17:52:50.993640683Z waiting for server to start....2026-12-23 17:52:50.993 UTC [41] LOG:  starting PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1  | 2026-12-23T17:52:50.997180841Z 2026-12-23 17:52:50.996 UTC [41] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-23T17:52:51.018171640Z 2026-12-23 17:52:51.017 UTC [44] LOG:  database system was shut down at 2026-12-23 17:52:49 UTC
+fastapi-1   | 2026-12-23T17:58:03.499490054Z INFO:     127.0.0.1:38606 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:58:13.601421861Z INFO:     127.0.0.1:41642 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:58:23.705651711Z INFO:     127.0.0.1:32946 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:58:33.815044607Z INFO:     127.0.0.1:41454 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:58:43.920205494Z INFO:     127.0.0.1:45704 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.024846817Z 2026-12-23 17:52:51.024 UTC [41] LOG:  database system is ready to accept connections
+fastapi-1   | 2026-12-23T17:58:54.139856191Z INFO:     127.0.0.1:55888 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.025847778Z 2026-12-23 17:52:51.025 UTC [47] LOG:  TimescaleDB background worker launcher connected to shared catalogs
+fastapi-1   | 2026-12-23T17:59:04.264010050Z INFO:     127.0.0.1:60854 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:59:14.379967949Z INFO:     127.0.0.1:35242 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:59:24.501438909Z INFO:     127.0.0.1:47808 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:59:34.611873297Z INFO:     127.0.0.1:58946 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.067329877Z  done
+postgres-1  | 2026-12-23T17:52:51.067348450Z server started
+fastapi-1   | 2026-12-23T17:59:44.713114334Z INFO:     127.0.0.1:45642 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T17:59:54.816313735Z INFO:     127.0.0.1:40378 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.283353335Z CREATE DATABASE
+postgres-1  | 2026-12-23T17:52:51.284030693Z 
+postgres-1  | 2026-12-23T17:52:51.284039071Z 
+fastapi-1   | 2026-12-23T18:00:04.925579265Z INFO:     127.0.0.1:38822 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:00:15.039998110Z INFO:     127.0.0.1:37376 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:00:25.159228030Z INFO:     127.0.0.1:50420 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:00:35.261729562Z INFO:     127.0.0.1:49396 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.284048552Z /usr/local/bin/docker-entrypoint.sh: sourcing /docker-entrypoint-initdb.d/000_install_timescaledb.sh
+postgres-1  | 2026-12-23T17:52:51.568359344Z CREATE EXTENSION
+postgres-1  | 2026-12-23T17:52:51.887862715Z CREATE EXTENSION
+fastapi-1   | 2026-12-23T18:00:45.365376393Z INFO:     127.0.0.1:52718 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:51.887891593Z 2026-12-23 17:52:51.887 UTC [65] ERROR:  background worker "TimescaleDB Background Worker Scheduler for database 1" trying to connect to template database, exiting
+fastapi-1   | 2026-12-23T18:00:55.466313307Z INFO:     127.0.0.1:43328 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:01:05.568187531Z INFO:     127.0.0.1:52390 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:01:15.670605451Z INFO:     127.0.0.1:46784 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:01:25.883271641Z INFO:     127.0.0.1:55454 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:52.146686441Z CREATE EXTENSION
+postgres-1  | 2026-12-23T17:52:52.147197866Z 
+postgres-1  | 2026-12-23T17:52:52.147206759Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001-schema.sql
+postgres-1  | 2026-12-23T17:52:52.157018767Z psql:/docker-entrypoint-initdb.d/001-schema.sql:1: NOTICE:  extension "timescaledb" already exists, skipping
+postgres-1  | 2026-12-23T17:52:52.157025235Z CREATE EXTENSION
+postgres-1  | 2026-12-23T17:52:52.176139947Z CREATE TABLE
+postgres-1  | 2026-12-23T17:52:52.187544920Z CREATE TABLE
+postgres-1  | 2026-12-23T17:52:52.192707504Z       create_hypertable       
+postgres-1  | 2026-12-23T17:52:52.192731064Z ------------------------------
+postgres-1  | 2026-12-23T17:52:52.192732849Z  (1,public,sensor_readings,t)
+postgres-1  | 2026-12-23T17:52:52.192734229Z (1 row)
+postgres-1  | 2026-12-23T17:52:52.192735929Z 
+postgres-1  | 2026-12-23T17:52:52.195488723Z CREATE INDEX
+postgres-1  | 2026-12-23T17:52:52.202891430Z  add_retention_policy 
+postgres-1  | 2026-12-23T17:52:52.202920736Z ----------------------
+postgres-1  | 2026-12-23T17:52:52.202922524Z                  1000
+postgres-1  | 2026-12-23T17:52:52.202941275Z (1 row)
+postgres-1  | 2026-12-23T17:52:52.202943162Z 
+postgres-1  | 2026-12-23T17:52:52.208561636Z CREATE TABLE
+postgres-1  | 2026-12-23T17:52:52.211660709Z    create_hypertable    
+postgres-1  | 2026-12-23T17:52:52.211691158Z ------------------------
+postgres-1  | 2026-12-23T17:52:52.211692969Z  (2,public,cv_events,t)
+postgres-1  | 2026-12-23T17:52:52.211694387Z (1 row)
+postgres-1  | 2026-12-23T17:52:52.211696144Z 
+postgres-1  | 2026-12-23T17:52:52.214484225Z CREATE INDEX
+postgres-1  | 2026-12-23T17:52:52.222273683Z  add_retention_policy 
+postgres-1  | 2026-12-23T17:52:52.222296751Z ----------------------
+postgres-1  | 2026-12-23T17:52:52.222297732Z                  1001
+postgres-1  | 2026-12-23T17:52:52.222298614Z (1 row)
+postgres-1  | 2026-12-23T17:52:52.222299936Z 
+postgres-1  | 2026-12-23T17:52:52.226223671Z CREATE TABLE
+postgres-1  | 2026-12-23T17:52:52.227450449Z 
+postgres-1  | 2026-12-23T17:52:52.227473237Z 
+postgres-1  | 2026-12-23T17:52:52.227475153Z /usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/001_timescaledb_tune.sh
+postgres-1  | 2026-12-23T17:52:52.233612134Z [37;1mUsing postgresql.conf at this path:
+postgres-1  | 2026-12-23T17:52:52.233637549Z [0m/var/lib/postgresql/data/postgresql.conf
+postgres-1  | 2026-12-23T17:52:52.233638737Z 
+postgres-1  | 2026-12-23T17:52:52.239483795Z shared_buffers = 1958MB
+postgres-1  | 2026-12-23T17:52:52.239497782Z [37;1mWriting backup to:
+postgres-1  | 2026-12-23T17:52:52.239501782Z effective_cache_size = 5874MB
+postgres-1  | 2026-12-23T17:52:52.239507756Z maintenance_work_mem = 1002523kB
+postgres-1  | 2026-12-23T17:52:52.239506661Z [0m/tmp/timescaledb_tune.backup202612231752
+postgres-1  | 2026-12-23T17:52:52.239509768Z 
+fastapi-1   | 2026-12-23T18:01:36.006269454Z INFO:     127.0.0.1:44560 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:52.239508693Z work_mem = 7832kB
+postgres-1  | 2026-12-23T17:52:52.239510732Z [37;1mRecommendations based on 7.65 GB of available memory and 8 CPUs for PostgreSQL 17
+postgres-1  | 2026-12-23T17:52:52.239512429Z timescaledb.max_background_workers = 16
+postgres-1  | 2026-12-23T17:52:52.239515678Z max_worker_processes = 27
+postgres-1  | 2026-12-23T17:52:52.239516586Z max_parallel_workers_per_gather = 4
+postgres-1  | 2026-12-23T17:52:52.239517460Z max_parallel_workers = 8
+postgres-1  | 2026-12-23T17:52:52.239518312Z wal_buffers = 16MB
+postgres-1  | 2026-12-23T17:52:52.239519167Z min_wal_size = 512MB
+postgres-1  | 2026-12-23T17:52:52.239520010Z default_statistics_target = 100
+postgres-1  | 2026-12-23T17:52:52.239520864Z random_page_cost = 1.1
+postgres-1  | 2026-12-23T17:52:52.239521731Z checkpoint_completion_target = 0.9
+fastapi-1   | 2026-12-23T18:01:46.110242739Z INFO:     127.0.0.1:50334 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:52.239522910Z max_locks_per_transaction = 128
+postgres-1  | 2026-12-23T17:52:52.239523748Z autovacuum_max_workers = 10
+postgres-1  | 2026-12-23T17:52:52.239524578Z autovacuum_naptime = 10
+postgres-1  | 2026-12-23T17:52:52.239528502Z default_toast_compression = lz4
+postgres-1  | 2026-12-23T17:52:52.239529361Z jit = off
+postgres-1  | 2026-12-23T17:52:52.239530333Z effective_io_concurrency = 256
+postgres-1  | 2026-12-23T17:52:52.239531188Z timescaledb.last_tuned = '2026-12-23T17:52:52Z'
+postgres-1  | 2026-12-23T17:52:52.239532100Z timescaledb.last_tuned_version = '0.19.1'
+postgres-1  | 2026-12-23T17:52:52.240147405Z [0m[37;1mSaving changes to: /var/lib/postgresql/data/postgresql.conf
+fastapi-1   | 2026-12-23T18:01:56.234794169Z INFO:     127.0.0.1:60154 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:02:06.360212654Z INFO:     127.0.0.1:34610 - "GET /health HTTP/1.1" 200 OK
+fastapi-1   | 2026-12-23T18:02:16.467540428Z INFO:     127.0.0.1:38434 - "GET /health HTTP/1.1" 200 OK
+postgres-1  | 2026-12-23T17:52:52.240153150Z [0m[37;1mRestart PostgreSQL to apply the modified configuration
+postgres-1  | 2026-12-23T17:52:52.241526801Z 
+postgres-1  | 2026-12-23T17:52:52.242218209Z waiting for server to shut down....2026-12-23 17:52:52.242 UTC [41] LOG:  received fast shutdown request
+postgres-1  | 2026-12-23T17:52:52.291343975Z 2026-12-23 17:52:52.291 UTC [41] LOG:  aborting any active transactions
+postgres-1  | 2026-12-23T17:52:52.294273152Z 2026-12-23 17:52:52.291 UTC [59] FATAL:  terminating background worker "TimescaleDB Background Worker Scheduler" due to administrator command
+postgres-1  | 2026-12-23T17:52:52.294308094Z 2026-12-23 17:52:52.291 UTC [68] FATAL:  terminating background worker "TimescaleDB Background Worker Scheduler" due to administrator command
+postgres-1  | 2026-12-23T17:52:52.294309640Z 2026-12-23 17:52:52.291 UTC [47] FATAL:  terminating background worker "TimescaleDB Background Worker Launcher" due to administrator command
+postgres-1  | 2026-12-23T17:52:52.294310931Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Launcher" (PID 47) exited with exit code 1
+postgres-1  | 2026-12-23T17:52:52.294312239Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "logical replication launcher" (PID 48) exited with exit code 1
+postgres-1  | 2026-12-23T17:52:52.294314416Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Scheduler" (PID 59) exited with exit code 1
+postgres-1  | 2026-12-23T17:52:52.294315645Z 2026-12-23 17:52:52.294 UTC [41] LOG:  background worker "TimescaleDB Background Worker Scheduler" (PID 68) exited with exit code 1
+postgres-1  | 2026-12-23T17:52:52.301980466Z 2026-12-23 17:52:52.301 UTC [42] LOG:  shutting down
+postgres-1  | 2026-12-23T17:52:52.306365162Z 2026-12-23 17:52:52.306 UTC [42] LOG:  checkpoint starting: shutdown immediate
+postgres-1  | 2026-12-23T17:52:53.652779944Z .2026-12-23 17:52:53.652 UTC [90] FATAL:  the database system is shutting down
+postgres-1  | 2026-12-23T17:52:54.144219758Z 2026-12-23 17:52:54.143 UTC [42] LOG:  checkpoint complete: wrote 1790 buffers (10.9%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.320 s, sync=1.504 s, total=1.843 s; sync files=780, longest=0.335 s, average=0.002 s; distance=10324 kB, estimate=10324 kB; lsn=0/1F1AEB8, redo lsn=0/1F1AEB8
+postgres-1  | 2026-12-23T17:52:54.150268840Z 2026-12-23 17:52:54.149 UTC [41] LOG:  database system is shut down
+postgres-1  | 2026-12-23T17:52:54.247462724Z  done
+postgres-1  | 2026-12-23T17:52:54.247484618Z server stopped
+postgres-1  | 2026-12-23T17:52:54.248351671Z 
+postgres-1  | 2026-12-23T17:52:54.248362241Z PostgreSQL init process complete; ready for start up.
+postgres-1  | 2026-12-23T17:52:54.248364208Z 
+postgres-1  | 2026-12-23T17:52:54.316966569Z [0m2026-12-23 17:52:54.316 UTC [1] LOG:  starting PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+postgres-1  | 2026-12-23T17:52:54.316984858Z 2026-12-23 17:52:54.316 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1  | 2026-12-23T17:52:54.316986372Z 2026-12-23 17:52:54.316 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1  | 2026-12-23T17:52:54.323168664Z 2026-12-23 17:52:54.322 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-23T17:52:54.335630491Z 2026-12-23 17:52:54.335 UTC [94] LOG:  database system was shut down at 2026-12-23 17:52:54 UTC
+postgres-1  | 2026-12-23T17:52:54.387318994Z 2026-12-23 17:52:54.387 UTC [1] LOG:  database system is ready to accept connections
+postgres-1  | 2026-12-23T17:52:54.388804431Z 2026-12-23 17:52:54.388 UTC [97] LOG:  TimescaleDB background worker launcher connected to shared catalogs
+postgres-1  | 2026-12-23T17:57:54.424039277Z 2026-12-23 17:57:54.423 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T17:58:37.518031448Z 2026-12-23 17:58:37.517 UTC [92] LOG:  checkpoint complete: wrote 432 buffers (0.2%); 0 WAL file(s) added, 0 removed, 1 recycled; write=43.055 s, sync=0.026 s, total=43.095 s; sync files=146, longest=0.002 s, average=0.001 s; distance=1706 kB, estimate=1706 kB; lsn=0/20C57E0, redo lsn=0/20C5750
+postgres-1  | 2026-12-23T18:02:54.616067457Z 2026-12-23 18:02:54.615 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T18:02:55.042337905Z 2026-12-23 18:02:55.042 UTC [92] LOG:  checkpoint complete: wrote 5 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.410 s, sync=0.005 s, total=0.427 s; sync files=5, longest=0.004 s, average=0.001 s; distance=3 kB, estimate=1535 kB; lsn=0/20C65F0, redo lsn=0/20C6598
+postgres-1  | 2026-12-23T18:32:54.592365347Z 2026-12-23 18:32:54.591 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T18:32:55.365087354Z 2026-12-23 18:32:55.364 UTC [92] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.749 s, sync=0.007 s, total=0.774 s; sync files=7, longest=0.003 s, average=0.001 s; distance=21 kB, estimate=1384 kB; lsn=0/20CBCB0, redo lsn=0/20CBC58
+postgres-1  | 2026-12-23T18:37:54.678545834Z 2026-12-23 18:37:54.678 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T18:37:59.035604325Z 2026-12-23 18:37:59.035 UTC [92] LOG:  checkpoint complete: wrote 43 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.333 s, sync=0.012 s, total=4.358 s; sync files=16, longest=0.005 s, average=0.001 s; distance=589 kB, estimate=1304 kB; lsn=0/216C548, redo lsn=0/215F0F8
+postgres-1  | 2026-12-23T18:42:54.122352597Z 2026-12-23 18:42:54.121 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T18:42:59.314228540Z 2026-12-23 18:42:59.314 UTC [92] LOG:  checkpoint complete: wrote 52 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.169 s, sync=0.011 s, total=5.193 s; sync files=15, longest=0.005 s, average=0.001 s; distance=647 kB, estimate=1239 kB; lsn=0/22125A0, redo lsn=0/2200F98
+postgres-1  | 2026-12-23T18:47:54.412638604Z 2026-12-23 18:47:54.412 UTC [92] LOG:  checkpoint starting: time
+postgres-1  | 2026-12-23T18:48:02.913515811Z 2026-12-23 18:48:02.913 UTC [92] LOG:  checkpoint complete: wrote 90 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.473 s, sync=0.015 s, total=8.502 s; sync files=27, longest=0.003 s, average=0.001 s; distance=575 kB, estimate=1172 kB; lsn=0/22A4118, redo lsn=0/2290E90
+mosquitto-1  | 2026-12-23T17:52:48.921707143Z 1798048368: Info: running mosquitto as user: mosquitto.
+mosquitto-1  | 2026-12-23T17:52:48.921765538Z 1798048368: mosquitto version 2.1.4 starting
+mosquitto-1  | 2026-12-23T17:52:48.921769303Z 1798048368: Config loaded from /mosquitto/config/mosquitto.conf.
+mosquitto-1  | 2026-12-23T17:52:48.921770716Z 1798048368: Bridge support available.
+mosquitto-1  | 2026-12-23T17:52:48.921772010Z 1798048368: Persistence support available.
+mosquitto-1  | 2026-12-23T17:52:48.921773263Z 1798048368: TLS support available.
+mosquitto-1  | 2026-12-23T17:52:48.921774468Z 1798048368: TLS-PSK support available.
+mosquitto-1  | 2026-12-23T17:52:48.921775737Z 1798048368: Websockets support available.
+mosquitto-1  | 2026-12-23T17:52:48.922013247Z 1798048368: Opening ipv4 listen socket on port 1883.
+mosquitto-1  | 2026-12-23T17:52:48.922295413Z 1798048368: Opening ipv6 listen socket on port 1883.
+mosquitto-1  | 2026-12-23T17:52:48.922307209Z 1798048368: mosquitto version 2.1.4 running
+mosquitto-1  | 2026-12-23T17:52:58.982626035Z 1798048378: New connection from ::1:43732 on port 1883.
+mosquitto-1  | 2026-12-23T17:52:58.983109926Z 1798048378: New client connected from ::1:43732 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:52:59.023716275Z 1798048379: Client healthcheck [::1:43732] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:01.904627317Z 1798048381: New connection from 172.18.0.4:52789 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:01.904656671Z 1798048381: New client connected from 172.18.0.4:52789 as echotwin-backend (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:09.072689789Z 1798048389: New connection from ::1:39386 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:09.073101981Z 1798048389: New client connected from ::1:39386 as healthcheck (p4, c1, k60).
+fastapi-1   | 2026-12-23T18:02:26.581374685Z INFO:     127.0.0.1:49282 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:02:36.683342017Z INFO:     127.0.0.1:47532 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:53:09.115892430Z 1798048389: Client healthcheck [::1:39386] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:19.165970414Z 1798048399: New connection from ::1:45084 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:19.166338979Z 1798048399: New client connected from ::1:45084 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:02:46.793617923Z INFO:     127.0.0.1:40086 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:53:19.207966993Z 1798048399: Client healthcheck [::1:45084] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:29.261548894Z 1798048409: New connection from ::1:54662 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:29.262130896Z 1798048409: New client connected from ::1:54662 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:29.303947287Z 1798048409: Client healthcheck [::1:54662] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:31.224862802Z 1798048411: New connection from 172.18.0.1:41652 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:31.230812193Z 1798048411: New client connected from 172.18.0.1:41652 as auto-ACC18077-4BB8-D7E1-7063-5FA79A9C48F4 (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:31.234540904Z 1798048411: Client auto-ACC18077-4BB8-D7E1-7063-5FA79A9C48F4 [172.18.0.1:41652] disconnected.
+mosquitto-1  | 2026-12-23T17:53:39.353332445Z 1798048419: New connection from ::1:59858 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:39.353831272Z 1798048419: New client connected from ::1:59858 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:39.395906197Z 1798048419: Client healthcheck [::1:59858] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:49.442312517Z 1798048429: New connection from ::1:42518 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:49.442564960Z 1798048429: New client connected from ::1:42518 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:49.484025039Z 1798048429: Client healthcheck [::1:42518] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:53:59.532451462Z 1798048439: New connection from ::1:45312 on port 1883.
+mosquitto-1  | 2026-12-23T17:53:59.532799024Z 1798048439: New client connected from ::1:45312 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:53:59.575935986Z 1798048439: Client healthcheck [::1:45312] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:54:09.624342112Z 1798048449: New connection from ::1:43322 on port 1883.
+mosquitto-1  | 2026-12-23T17:54:09.624651164Z 1798048449: New client connected from ::1:43322 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:54:09.668037198Z 1798048449: Client healthcheck [::1:43322] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:54:19.715585987Z 1798048459: New connection from ::1:50064 on port 1883.
+mosquitto-1  | 2026-12-23T17:54:19.716044989Z 1798048459: New client connected from ::1:50064 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:54:19.760057360Z 1798048459: Client healthcheck [::1:50064] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:02:56.912376022Z INFO:     127.0.0.1:58484 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:07.016172900Z INFO:     127.0.0.1:49054 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:17.339880003Z INFO:     127.0.0.1:54418 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:27.482556905Z INFO:     127.0.0.1:50108 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:37.622853034Z INFO:     127.0.0.1:36396 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:47.828072409Z INFO:     127.0.0.1:37680 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:03:57.962099744Z INFO:     127.0.0.1:40354 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:08.078047420Z INFO:     127.0.0.1:48882 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:18.223121250Z INFO:     127.0.0.1:59328 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:28.330491180Z INFO:     127.0.0.1:54400 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:38.458717738Z INFO:     127.0.0.1:42382 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:48.571689798Z INFO:     127.0.0.1:34328 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:04:58.677584957Z INFO:     127.0.0.1:60014 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:08.800504647Z INFO:     127.0.0.1:44930 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:18.914315605Z INFO:     127.0.0.1:33938 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:29.020509824Z INFO:     127.0.0.1:50414 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:39.130692738Z INFO:     127.0.0.1:48640 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:49.236487531Z INFO:     127.0.0.1:57384 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:05:59.367889576Z INFO:     127.0.0.1:47598 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:54:29.808407201Z 1798048469: New connection from ::1:41032 on port 1883.
+mosquitto-1  | 2026-12-23T17:54:29.808839061Z 1798048469: New client connected from ::1:41032 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:54:29.852065778Z 1798048469: Client healthcheck [::1:41032] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:54:39.906192732Z 1798048479: New connection from ::1:51672 on port 1883.
+mosquitto-1  | 2026-12-23T17:54:39.906413866Z 1798048479: New client connected from ::1:51672 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:54:39.947930950Z 1798048479: Client healthcheck [::1:51672] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:54:50.004765521Z 1798048490: New connection from ::1:35008 on port 1883.
+mosquitto-1  | 2026-12-23T17:54:50.005283140Z 1798048490: New client connected from ::1:35008 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:54:50.047870245Z 1798048490: Client healthcheck [::1:35008] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:55:00.129681877Z 1798048500: New connection from ::1:36960 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:00.130123244Z 1798048500: New client connected from ::1:36960 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:00.171996516Z 1798048500: Client healthcheck [::1:36960] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:55:10.222254663Z 1798048510: New connection from ::1:49388 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:10.222617797Z 1798048510: New client connected from ::1:49388 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:10.267698812Z 1798048510: Client healthcheck [::1:49388] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:55:20.316250635Z 1798048520: New connection from ::1:41728 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:20.316538922Z 1798048520: New client connected from ::1:41728 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:20.359919092Z 1798048520: Client healthcheck [::1:41728] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:55:30.418625839Z 1798048530: New connection from ::1:45666 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:30.419719139Z 1798048530: New client connected from ::1:45666 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:30.463791156Z 1798048530: Client healthcheck [::1:45666] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:06:09.498367237Z INFO:     127.0.0.1:54856 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:06:19.618407214Z INFO:     127.0.0.1:40066 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:06:29.734915690Z INFO:     127.0.0.1:39524 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:06:39.840550219Z INFO:     127.0.0.1:33548 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:06:49.980091979Z INFO:     127.0.0.1:42328 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:00.092521994Z INFO:     127.0.0.1:33250 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:10.207747677Z INFO:     127.0.0.1:40976 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:20.352974917Z INFO:     127.0.0.1:36210 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:30.471105304Z INFO:     127.0.0.1:57740 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:40.590797964Z INFO:     127.0.0.1:35618 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:07:50.700692134Z INFO:     127.0.0.1:33756 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:00.812824366Z INFO:     127.0.0.1:37326 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:10.924050476Z INFO:     127.0.0.1:55368 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:21.032144708Z INFO:     127.0.0.1:45604 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:31.138009371Z INFO:     127.0.0.1:40460 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:41.245192416Z INFO:     127.0.0.1:42666 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:08:51.347524624Z INFO:     127.0.0.1:55288 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:01.452555421Z INFO:     127.0.0.1:40940 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:11.628459975Z INFO:     127.0.0.1:45142 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:21.756278581Z INFO:     127.0.0.1:45568 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:31.920667635Z INFO:     127.0.0.1:37858 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:42.159716412Z INFO:     127.0.0.1:58004 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:09:52.292360773Z INFO:     127.0.0.1:53102 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:02.524614262Z INFO:     127.0.0.1:57770 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:12.640343179Z INFO:     127.0.0.1:39124 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:22.758279238Z INFO:     127.0.0.1:43642 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:32.868561212Z INFO:     127.0.0.1:48134 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:43.019571080Z INFO:     127.0.0.1:34876 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:10:53.233714456Z INFO:     127.0.0.1:49582 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:03.354947267Z INFO:     127.0.0.1:57642 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:13.501990344Z INFO:     127.0.0.1:49306 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:23.616206506Z INFO:     127.0.0.1:33452 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:33.770985692Z INFO:     127.0.0.1:51224 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:43.897332995Z INFO:     127.0.0.1:59160 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:11:54.010028185Z INFO:     127.0.0.1:44690 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:04.116298085Z INFO:     127.0.0.1:46122 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:14.231023479Z INFO:     127.0.0.1:50128 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:24.418685375Z INFO:     127.0.0.1:59908 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:34.539302741Z INFO:     127.0.0.1:48972 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:44.646844001Z INFO:     127.0.0.1:59866 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:12:54.752092205Z INFO:     127.0.0.1:58980 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:04.858103323Z INFO:     127.0.0.1:56990 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:14.963287280Z INFO:     127.0.0.1:54436 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:25.066564110Z INFO:     127.0.0.1:48672 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:35.173186151Z INFO:     127.0.0.1:49922 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:45.276052721Z INFO:     127.0.0.1:45638 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:13:55.382658610Z INFO:     127.0.0.1:33888 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:05.490030818Z INFO:     127.0.0.1:60564 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:15.599625303Z INFO:     127.0.0.1:43160 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:25.706987881Z INFO:     127.0.0.1:39878 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:35.826258289Z INFO:     127.0.0.1:48510 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:45.946904993Z INFO:     127.0.0.1:44404 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:14:56.057127171Z INFO:     127.0.0.1:48402 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:06.161102076Z INFO:     127.0.0.1:54442 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:16.269501102Z INFO:     127.0.0.1:37228 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:26.382762905Z INFO:     127.0.0.1:49142 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:36.493744058Z INFO:     127.0.0.1:42662 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:46.602423761Z INFO:     127.0.0.1:51004 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:15:56.702945577Z INFO:     127.0.0.1:55992 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:06.812183893Z INFO:     127.0.0.1:58404 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:16.917611908Z INFO:     127.0.0.1:39590 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:27.021887725Z INFO:     127.0.0.1:49010 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:37.126765038Z INFO:     127.0.0.1:34500 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:47.232825484Z INFO:     127.0.0.1:56834 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:16:57.338040878Z INFO:     127.0.0.1:36730 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:07.441121081Z INFO:     127.0.0.1:49458 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:17.542114750Z INFO:     127.0.0.1:36744 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:27.684985632Z INFO:     127.0.0.1:57582 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:37.788644047Z INFO:     127.0.0.1:43960 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:47.896118283Z INFO:     127.0.0.1:42126 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:17:58.007160440Z INFO:     127.0.0.1:39752 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:08.130273317Z INFO:     127.0.0.1:38662 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:18.244531244Z INFO:     127.0.0.1:44782 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:28.353997857Z INFO:     127.0.0.1:42760 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:38.455452274Z INFO:     127.0.0.1:55796 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:48.560135685Z INFO:     127.0.0.1:54364 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:18:58.661187881Z INFO:     127.0.0.1:38248 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:08.765159288Z INFO:     127.0.0.1:37012 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:18.873107224Z INFO:     127.0.0.1:55240 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:28.980824802Z INFO:     127.0.0.1:51326 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:39.089534397Z INFO:     127.0.0.1:40450 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:49.191567861Z INFO:     127.0.0.1:44408 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:19:59.295226665Z INFO:     127.0.0.1:38532 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:09.408237699Z INFO:     127.0.0.1:49426 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:19.522175418Z INFO:     127.0.0.1:58362 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:29.645694161Z INFO:     127.0.0.1:50538 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:39.751680020Z INFO:     127.0.0.1:34360 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:49.869087952Z INFO:     127.0.0.1:55878 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:20:59.975835091Z INFO:     127.0.0.1:34990 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:21:10.088838666Z INFO:     127.0.0.1:36836 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:21:20.245925581Z INFO:     127.0.0.1:50934 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:55:40.511772840Z 1798048540: New connection from ::1:48296 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:40.512154891Z 1798048540: New client connected from ::1:48296 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:40.555712167Z 1798048540: Client healthcheck [::1:48296] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:55:50.622305082Z 1798048550: New connection from ::1:47474 on port 1883.
+mosquitto-1  | 2026-12-23T17:55:50.622769052Z 1798048550: New client connected from ::1:47474 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:55:50.667986525Z 1798048550: Client healthcheck [::1:47474] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:21:30.352630161Z INFO:     127.0.0.1:55470 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:21:40.459165285Z INFO:     127.0.0.1:38528 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:21:50.571787776Z INFO:     127.0.0.1:53792 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:22:00.679824828Z INFO:     127.0.0.1:36476 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:56:00.719058815Z 1798048560: New connection from ::1:45042 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:00.719429579Z 1798048560: New client connected from ::1:45042 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:22:10.795506367Z INFO:     127.0.0.1:53230 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:56:00.767683948Z 1798048560: Client healthcheck [::1:45042] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:22:20.901786632Z INFO:     127.0.0.1:47198 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:22:31.012682902Z INFO:     127.0.0.1:41476 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:22:41.120095748Z INFO:     127.0.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:22:51.227395964Z INFO:     127.0.0.1:44624 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:23:01.334371436Z INFO:     127.0.0.1:49500 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:56:10.816015131Z 1798048570: New connection from ::1:39014 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:10.816325553Z 1798048570: New client connected from ::1:39014 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:56:10.859799762Z 1798048570: Client healthcheck [::1:39014] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:56:20.910174132Z 1798048580: New connection from ::1:47636 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:20.910665436Z 1798048580: New client connected from ::1:47636 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:56:20.955874296Z 1798048580: Client healthcheck [::1:47636] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:56:31.006011709Z 1798048591: New connection from ::1:59276 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:31.006447825Z 1798048591: New client connected from ::1:59276 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:56:31.048005551Z 1798048591: Client healthcheck [::1:59276] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:56:41.099895960Z 1798048601: New connection from ::1:57570 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:41.100180696Z 1798048601: New client connected from ::1:57570 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:56:41.143887870Z 1798048601: Client healthcheck [::1:57570] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:56:51.191879189Z 1798048611: New connection from ::1:58412 on port 1883.
+mosquitto-1  | 2026-12-23T17:56:51.192290015Z 1798048611: New client connected from ::1:58412 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:56:51.239855565Z 1798048611: Client healthcheck [::1:58412] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:57:01.287050436Z 1798048621: New connection from ::1:38080 on port 1883.
+fastapi-1    | 2026-12-23T18:23:11.446436725Z INFO:     127.0.0.1:42696 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:23:21.566651748Z INFO:     127.0.0.1:43180 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:23:31.736000944Z INFO:     127.0.0.1:35346 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:23:41.868116647Z INFO:     127.0.0.1:52982 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:23:51.978011299Z INFO:     127.0.0.1:50354 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:02.080482188Z INFO:     127.0.0.1:46750 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:12.185930292Z INFO:     127.0.0.1:45246 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:22.363461605Z INFO:     127.0.0.1:54220 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:32.485695889Z INFO:     127.0.0.1:41664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:42.597163292Z INFO:     127.0.0.1:52556 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:24:52.702945423Z INFO:     127.0.0.1:40754 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:02.820857628Z INFO:     127.0.0.1:45372 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:12.927517929Z INFO:     127.0.0.1:54990 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:23.041888709Z INFO:     127.0.0.1:41722 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:33.150214207Z INFO:     127.0.0.1:47056 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:43.254758324Z INFO:     127.0.0.1:58804 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:25:53.363406044Z INFO:     127.0.0.1:45474 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:26:03.487735738Z INFO:     127.0.0.1:57996 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:26:13.606235987Z INFO:     127.0.0.1:43014 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:26:23.713015655Z INFO:     127.0.0.1:48192 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:26:33.826423191Z INFO:     127.0.0.1:35344 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:01.287358746Z 1798048621: New client connected from ::1:38080 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:26:43.952751594Z INFO:     127.0.0.1:49930 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:01.332044266Z 1798048621: Client healthcheck [::1:38080] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:57:11.380616455Z 1798048631: New connection from ::1:57508 on port 1883.
+mosquitto-1  | 2026-12-23T17:57:11.380825277Z 1798048631: New client connected from ::1:57508 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:57:11.424027218Z 1798048631: Client healthcheck [::1:57508] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:57:21.470449836Z 1798048641: New connection from ::1:42340 on port 1883.
+mosquitto-1  | 2026-12-23T17:57:21.470675749Z 1798048641: New client connected from ::1:42340 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:57:21.511933677Z 1798048641: Client healthcheck [::1:42340] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:57:31.559914756Z 1798048651: New connection from ::1:43074 on port 1883.
+mosquitto-1  | 2026-12-23T17:57:31.560176496Z 1798048651: New client connected from ::1:43074 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:57:31.608081420Z 1798048651: Client healthcheck [::1:43074] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:57:41.656479794Z 1798048661: New connection from ::1:34644 on port 1883.
+fastapi-1    | 2026-12-23T18:26:54.141580495Z INFO:     127.0.0.1:50416 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:04.263121033Z INFO:     127.0.0.1:46048 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:14.373175094Z INFO:     127.0.0.1:39414 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:24.481184477Z INFO:     127.0.0.1:52182 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:34.584369596Z INFO:     127.0.0.1:52088 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:44.688411097Z INFO:     127.0.0.1:54760 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:27:54.792722112Z INFO:     127.0.0.1:59632 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:04.893215365Z INFO:     127.0.0.1:59988 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:15.004634335Z INFO:     127.0.0.1:41216 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:25.110941585Z INFO:     127.0.0.1:50310 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:34.720173293Z INFO:     127.0.0.1:56664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:44.837279486Z INFO:     127.0.0.1:47726 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:28:54.975739460Z INFO:     127.0.0.1:40692 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:05.117600944Z INFO:     127.0.0.1:60554 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:15.246574639Z INFO:     127.0.0.1:51946 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:25.373287244Z INFO:     127.0.0.1:43430 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:35.482882548Z INFO:     127.0.0.1:34374 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:45.634065538Z INFO:     127.0.0.1:43266 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:29:55.758742776Z INFO:     127.0.0.1:34346 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:05.875470669Z INFO:     127.0.0.1:47346 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:16.012326218Z INFO:     127.0.0.1:37780 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:26.125140589Z INFO:     127.0.0.1:46950 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:36.266137751Z INFO:     127.0.0.1:55624 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:46.372754378Z INFO:     127.0.0.1:43472 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:30:56.478143668Z INFO:     127.0.0.1:38602 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:06.580556120Z INFO:     127.0.0.1:35132 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:16.682887800Z INFO:     127.0.0.1:57364 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:26.794935790Z INFO:     127.0.0.1:55350 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:36.916083734Z INFO:     127.0.0.1:50298 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:47.025560221Z INFO:     127.0.0.1:59470 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:31:57.138504505Z INFO:     127.0.0.1:52706 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:32:07.259720746Z INFO:     127.0.0.1:40250 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:32:16.865899688Z INFO:     127.0.0.1:46198 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:32:26.983551925Z INFO:     127.0.0.1:45140 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:41.656820903Z 1798048661: New client connected from ::1:34644 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:32:37.090621963Z INFO:     127.0.0.1:43134 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:41.699968751Z 1798048661: Client healthcheck [::1:34644] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:32:47.196126350Z INFO:     127.0.0.1:52010 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:51.747458932Z 1798048671: New connection from ::1:60772 on port 1883.
+mosquitto-1  | 2026-12-23T17:57:51.747790291Z 1798048671: New client connected from ::1:60772 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:32:57.313597053Z INFO:     127.0.0.1:56806 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:57:51.791977732Z 1798048671: Client healthcheck [::1:60772] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:33:07.421230435Z INFO:     127.0.0.1:44532 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:01.838872325Z 1798048681: New connection from ::1:45476 on port 1883.
+fastapi-1    | 2026-12-23T18:33:17.534471159Z INFO:     127.0.0.1:36800 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:01.839169414Z 1798048681: New client connected from ::1:45476 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:33:27.687959288Z INFO:     127.0.0.1:56610 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:01.879875027Z 1798048681: Client healthcheck [::1:45476] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:33:37.797710919Z INFO:     127.0.0.1:40610 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:11.926981052Z 1798048691: New connection from ::1:54922 on port 1883.
+fastapi-1    | 2026-12-23T18:33:47.903813570Z INFO:     127.0.0.1:34802 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:11.927354528Z 1798048691: New client connected from ::1:54922 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:33:57.503730823Z INFO:     127.0.0.1:37204 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:11.972066557Z 1798048691: Client healthcheck [::1:54922] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:58:22.020853118Z 1798048702: New connection from ::1:57796 on port 1883.
+fastapi-1    | 2026-12-23T18:34:07.634255840Z INFO:     127.0.0.1:59492 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:22.021232798Z 1798048702: New client connected from ::1:57796 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:34:17.760643189Z INFO:     127.0.0.1:49174 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:22.063942873Z 1798048702: Client healthcheck [::1:57796] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:58:32.111060811Z 1798048712: New connection from ::1:34884 on port 1883.
+mosquitto-1  | 2026-12-23T17:58:32.111334477Z 1798048712: New client connected from ::1:34884 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:58:32.156030930Z 1798048712: Client healthcheck [::1:34884] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:58:42.203428779Z 1798048722: New connection from ::1:60894 on port 1883.
+mosquitto-1  | 2026-12-23T17:58:42.203553814Z 1798048722: New client connected from ::1:60894 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:58:42.247892406Z 1798048722: Client healthcheck [::1:60894] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:34:27.447178700Z INFO:     127.0.0.1:49086 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:52.298151993Z 1798048732: New connection from ::1:57504 on port 1883.
+fastapi-1    | 2026-12-23T18:34:37.565958691Z INFO:     127.0.0.1:37166 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:52.298573388Z 1798048732: New client connected from ::1:57504 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:34:47.677042287Z INFO:     127.0.0.1:51304 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:58:52.339934970Z 1798048732: Client healthcheck [::1:57504] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:34:57.225463389Z INFO:     127.0.0.1:43148 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:02.395199746Z 1798048742: New connection from ::1:54670 on port 1883.
+fastapi-1    | 2026-12-23T18:35:07.356191119Z INFO:     127.0.0.1:42316 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:02.395432025Z 1798048742: New client connected from ::1:54670 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:35:17.512117419Z INFO:     127.0.0.1:59934 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:35:27.845094099Z INFO:     127.0.0.1:44432 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:35:38.378618141Z INFO:     127.0.0.1:55726 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:35:49.098291035Z INFO:     127.0.0.1:56114 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:35:58.750487717Z INFO:     127.0.0.1:56822 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:36:08.870790599Z INFO:     127.0.0.1:51278 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:36:19.009786695Z INFO:     127.0.0.1:43622 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:36:29.147435057Z INFO:     127.0.0.1:33702 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:02.439894901Z 1798048742: Client healthcheck [::1:54670] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:59:12.490773824Z 1798048752: New connection from ::1:43000 on port 1883.
+fastapi-1    | 2026-12-23T18:36:38.805014376Z INFO:     127.0.0.1:56804 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:12.491056255Z 1798048752: New client connected from ::1:43000 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:36:48.929777452Z INFO:     127.0.0.1:39022 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:36:59.038483481Z INFO:     127.0.0.1:56214 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:37:08.560110939Z INFO:     127.0.0.1:57152 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:12.532025603Z 1798048752: Client healthcheck [::1:43000] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:59:22.580938255Z 1798048762: New connection from ::1:54704 on port 1883.
+fastapi-1    | 2026-12-23T18:37:18.670474564Z INFO:     127.0.0.1:51150 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:22.581180955Z 1798048762: New client connected from ::1:54704 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:59:22.623855615Z 1798048762: Client healthcheck [::1:54704] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:59:32.677959789Z 1798048772: New connection from ::1:60720 on port 1883.
+mosquitto-1  | 2026-12-23T17:59:32.678127930Z 1798048772: New client connected from ::1:60720 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:37:28.786590334Z INFO:     127.0.0.1:45894 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:37:38.325989473Z INFO:     127.0.0.1:52386 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:32.719883126Z 1798048772: Client healthcheck [::1:60720] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:37:48.442351468Z INFO:     127.0.0.1:32876 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:37:58.580219556Z INFO:     127.0.0.1:57318 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:38:08.089850935Z INFO:     127.0.0.1:40884 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T17:59:42.766163873Z 1798048782: New connection from ::1:55154 on port 1883.
+mosquitto-1  | 2026-12-23T17:59:42.766346309Z 1798048782: New client connected from ::1:55154 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:59:42.807860342Z 1798048782: Client healthcheck [::1:55154] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T17:59:52.853113302Z 1798048792: New connection from ::1:55614 on port 1883.
+mosquitto-1  | 2026-12-23T17:59:52.853476757Z 1798048792: New client connected from ::1:55614 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T17:59:52.895861967Z 1798048792: Client healthcheck [::1:55614] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:38:18.216993389Z INFO:     127.0.0.1:34284 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:38:28.332543925Z INFO:     127.0.0.1:48716 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:38:37.874014615Z INFO:     127.0.0.1:47236 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:02.950133282Z 1798048802: New connection from ::1:58298 on port 1883.
+mosquitto-1  | 2026-12-23T18:00:02.950272244Z 1798048802: New client connected from ::1:58298 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:00:02.991900291Z 1798048802: Client healthcheck [::1:58298] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:00:13.042974797Z 1798048813: New connection from ::1:40016 on port 1883.
+mosquitto-1  | 2026-12-23T18:00:13.043432991Z 1798048813: New client connected from ::1:40016 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:00:13.087955787Z 1798048813: Client healthcheck [::1:40016] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:00:23.135272343Z 1798048823: New connection from ::1:59750 on port 1883.
+mosquitto-1  | 2026-12-23T18:00:23.135546514Z 1798048823: New client connected from ::1:59750 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:00:23.183943410Z 1798048823: Client healthcheck [::1:59750] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:00:33.231135250Z 1798048833: New connection from ::1:50652 on port 1883.
+mosquitto-1  | 2026-12-23T18:00:33.231745203Z 1798048833: New client connected from ::1:50652 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:38:47.996888383Z INFO:     127.0.0.1:49782 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:38:58.119925212Z INFO:     127.0.0.1:33642 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:07.662139462Z INFO:     127.0.0.1:38200 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:17.769013182Z INFO:     127.0.0.1:49662 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:27.883654731Z INFO:     127.0.0.1:44706 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:37.414185835Z INFO:     127.0.0.1:47056 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:46.888472862Z INFO:     172.18.0.1:33432 - "GET /sensor-readings HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:47.539776021Z INFO:     127.0.0.1:56022 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:39:57.660293114Z INFO:     127.0.0.1:46566 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:07.790002891Z INFO:     127.0.0.1:33664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:17.314242709Z INFO:     127.0.0.1:55766 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:33.276014416Z 1798048833: Client healthcheck [::1:50652] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:00:43.324699942Z 1798048843: New connection from ::1:45170 on port 1883.
+fastapi-1    | 2026-12-23T18:40:27.457720600Z INFO:     127.0.0.1:54822 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:37.582189908Z INFO:     127.0.0.1:59594 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:38.619016571Z INFO:     172.18.0.1:59274 - "GET /sensor-readings HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:47.114747767Z INFO:     127.0.0.1:52308 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:40:57.225590845Z INFO:     127.0.0.1:51690 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:41:07.343350673Z INFO:     127.0.0.1:33408 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:41:16.860914306Z INFO:     127.0.0.1:59552 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:43.324950312Z 1798048843: New client connected from ::1:45170 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:41:27.009449376Z INFO:     127.0.0.1:46194 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:43.372365375Z 1798048843: Client healthcheck [::1:45170] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:00:53.420846684Z 1798048853: New connection from ::1:33278 on port 1883.
+fastapi-1    | 2026-12-23T18:41:37.131669865Z INFO:     127.0.0.1:38084 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:53.421152049Z 1798048853: New client connected from ::1:33278 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:41:46.652690733Z INFO:     127.0.0.1:35530 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:41:56.768602829Z INFO:     127.0.0.1:60500 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:00:53.463989005Z 1798048853: Client healthcheck [::1:33278] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:42:06.888451392Z INFO:     127.0.0.1:36310 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:03.511091384Z 1798048863: New connection from ::1:38256 on port 1883.
+fastapi-1    | 2026-12-23T18:42:16.365745965Z INFO:     127.0.0.1:34944 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:03.511273784Z 1798048863: New client connected from ::1:38256 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:42:26.475178225Z INFO:     127.0.0.1:39200 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:42:36.581108784Z INFO:     127.0.0.1:54298 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:42:46.065496084Z INFO:     127.0.0.1:56432 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:42:56.177016048Z INFO:     127.0.0.1:60144 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:03.552125634Z 1798048863: Client healthcheck [::1:38256] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:01:13.598974810Z 1798048873: New connection from ::1:56084 on port 1883.
+fastapi-1    | 2026-12-23T18:43:06.283190430Z INFO:     127.0.0.1:49610 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:43:16.396767491Z INFO:     127.0.0.1:45220 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:43:25.785970410Z INFO:     127.0.0.1:47598 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:43:35.899055091Z INFO:     127.0.0.1:40554 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:13.599398292Z 1798048873: New client connected from ::1:56084 as healthcheck (p4, c1, k60).
+fastapi-1    | 2026-12-23T18:43:46.017618606Z INFO:     127.0.0.1:37030 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:13.643922936Z 1798048873: Client healthcheck [::1:56084] disconnected: connection closed by client.
+fastapi-1    | 2026-12-23T18:43:55.436614053Z INFO:     127.0.0.1:55664 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:44:05.544519218Z INFO:     127.0.0.1:57626 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:23.690418272Z 1798048883: New connection from ::1:39144 on port 1883.
+mosquitto-1  | 2026-12-23T18:01:23.690616675Z 1798048883: New client connected from ::1:39144 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:01:23.732006884Z 1798048883: Client healthcheck [::1:39144] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:01:33.778532215Z 1798048893: New connection from ::1:49648 on port 1883.
+fastapi-1    | 2026-12-23T18:44:15.665497817Z INFO:     127.0.0.1:34520 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:44:25.162555138Z INFO:     127.0.0.1:34144 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:44:35.286770489Z INFO:     127.0.0.1:49124 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:44:45.402073598Z INFO:     127.0.0.1:56148 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:44:54.795462729Z INFO:     127.0.0.1:40904 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:45:04.905532613Z INFO:     127.0.0.1:50790 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:45:15.024611255Z INFO:     127.0.0.1:52342 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:45:24.602449798Z INFO:     127.0.0.1:49892 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:45:34.711560436Z INFO:     127.0.0.1:48760 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:45:44.837538185Z INFO:     127.0.0.1:42752 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:01:33.778889294Z 1798048893: New client connected from ::1:49648 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:01:33.819847504Z 1798048893: Client healthcheck [::1:49648] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:01:43.867415675Z 1798048903: New connection from ::1:54810 on port 1883.
+mosquitto-1  | 2026-12-23T18:01:43.868007759Z 1798048903: New client connected from ::1:54810 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:01:43.911990546Z 1798048903: Client healthcheck [::1:54810] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:01:53.974537814Z 1798048913: New connection from ::1:45378 on port 1883.
+mosquitto-1  | 2026-12-23T18:01:53.975059525Z 1798048913: New client connected from ::1:45378 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:01:54.015927243Z 1798048914: Client healthcheck [::1:45378] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:04.074539236Z 1798048924: New connection from ::1:38578 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:04.074875305Z 1798048924: New client connected from ::1:38578 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:04.120238340Z 1798048924: Client healthcheck [::1:38578] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:14.171544865Z 1798048934: New connection from ::1:58026 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:14.172174875Z 1798048934: New client connected from ::1:58026 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:14.215902850Z 1798048934: Client healthcheck [::1:58026] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:24.261706769Z 1798048944: New connection from ::1:34044 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:24.262110627Z 1798048944: New client connected from ::1:34044 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:24.303972960Z 1798048944: Client healthcheck [::1:34044] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:34.348928904Z 1798048954: New connection from ::1:47738 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:34.349460809Z 1798048954: New client connected from ::1:47738 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:34.391938541Z 1798048954: Client healthcheck [::1:47738] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:44.440677463Z 1798048964: New connection from ::1:42030 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:44.441206423Z 1798048964: New client connected from ::1:42030 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:44.484001135Z 1798048964: Client healthcheck [::1:42030] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:02:54.533167389Z 1798048974: New connection from ::1:35818 on port 1883.
+mosquitto-1  | 2026-12-23T18:02:54.533494989Z 1798048974: New client connected from ::1:35818 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:02:54.575991598Z 1798048974: Client healthcheck [::1:35818] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:04.632105371Z 1798048984: New connection from ::1:50270 on port 1883.
+mosquitto-1  | 2026-12-23T18:03:04.632508693Z 1798048984: New client connected from ::1:50270 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:04.676009668Z 1798048984: Client healthcheck [::1:50270] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:14.722602310Z 1798048994: New connection from ::1:59444 on port 1883.
+mosquitto-1  | 2026-12-23T18:03:14.722892253Z 1798048994: New client connected from ::1:59444 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:14.763876925Z 1798048994: Client healthcheck [::1:59444] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:24.828955194Z 1798049004: New connection from ::1:37198 on port 1883.
+mosquitto-1  | 2026-12-23T18:03:24.829231007Z 1798049004: New client connected from ::1:37198 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:24.871992092Z 1798049004: Client healthcheck [::1:37198] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:34.927226983Z 1798049014: New connection from ::1:35506 on port 1883.
+mosquitto-1  | 2026-12-23T18:03:34.927496817Z 1798049014: New client connected from ::1:35506 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:34.971975030Z 1798049014: Client healthcheck [::1:35506] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:45.020734115Z 1798049025: New connection from ::1:40582 on port 1883.
+mosquitto-1  | 2026-12-23T18:03:45.020888975Z 1798049025: New client connected from ::1:40582 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:45.063801471Z 1798049025: Client healthcheck [::1:40582] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:03:55.130519366Z 1798049035: New connection from ::1:49348 on port 1883.
+fastapi-1    | 2026-12-23T18:47:11.285246684Z INFO:     Started server process [1]
+fastapi-1    | 2026-12-23T18:47:11.285316317Z INFO:     Waiting for application startup.
+fastapi-1    | 2026-12-23T18:47:11.370003520Z INFO:     Application startup complete.
+fastapi-1    | 2026-12-23T18:47:11.371866168Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+fastapi-1    | 2026-12-23T18:47:18.100455974Z MQTT listener connected, reason code: Success
+fastapi-1    | 2026-12-23T18:47:18.100509542Z INFO:     127.0.0.1:39114 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:47:28.223534009Z INFO:     127.0.0.1:58972 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:47:37.577124312Z INFO:     127.0.0.1:34782 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:47:47.696672415Z INFO:     127.0.0.1:43006 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:47:57.807670979Z INFO:     127.0.0.1:45274 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:48:07.280744292Z INFO:     127.0.0.1:53452 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:48:17.399614048Z INFO:     127.0.0.1:58972 - "GET /health HTTP/1.1" 200 OK
+fastapi-1    | 2026-12-23T18:48:27.542920724Z INFO:     127.0.0.1:52304 - "GET /health HTTP/1.1" 200 OK
+mosquitto-1  | 2026-12-23T18:03:55.130971268Z 1798049035: New client connected from ::1:49348 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:03:55.171901870Z 1798049035: Client healthcheck [::1:49348] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:05.220847729Z 1798049045: New connection from ::1:51182 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:05.221402512Z 1798049045: New client connected from ::1:51182 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:05.267987622Z 1798049045: Client healthcheck [::1:51182] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:15.313551436Z 1798049055: New connection from ::1:45910 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:15.313894563Z 1798049055: New client connected from ::1:45910 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:15.355886009Z 1798049055: Client healthcheck [::1:45910] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:25.409237223Z 1798049065: New connection from ::1:50862 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:25.409789086Z 1798049065: New client connected from ::1:50862 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:25.452106310Z 1798049065: Client healthcheck [::1:50862] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:35.507392628Z 1798049075: New connection from ::1:35972 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:35.507931108Z 1798049075: New client connected from ::1:35972 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:35.551846792Z 1798049075: Client healthcheck [::1:35972] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:45.599523472Z 1798049085: New connection from ::1:49306 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:45.599867827Z 1798049085: New client connected from ::1:49306 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:45.643871332Z 1798049085: Client healthcheck [::1:49306] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:04:55.691218694Z 1798049095: New connection from ::1:38268 on port 1883.
+mosquitto-1  | 2026-12-23T18:04:55.691456685Z 1798049095: New client connected from ::1:38268 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:04:55.735951663Z 1798049095: Client healthcheck [::1:38268] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:05.784655565Z 1798049105: New connection from ::1:42160 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:05.784968535Z 1798049105: New client connected from ::1:42160 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:05.827838802Z 1798049105: Client healthcheck [::1:42160] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:15.877153416Z 1798049115: New connection from ::1:57936 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:15.877494774Z 1798049115: New client connected from ::1:57936 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:15.923881703Z 1798049115: Client healthcheck [::1:57936] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:25.978037335Z 1798049125: New connection from ::1:33112 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:25.978692856Z 1798049125: New client connected from ::1:33112 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:26.019883410Z 1798049126: Client healthcheck [::1:33112] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:36.072412379Z 1798049136: New connection from ::1:42302 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:36.072927670Z 1798049136: New client connected from ::1:42302 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:36.116055403Z 1798049136: Client healthcheck [::1:42302] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:46.165250391Z 1798049146: New connection from ::1:43792 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:46.165563626Z 1798049146: New client connected from ::1:43792 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:46.207964241Z 1798049146: Client healthcheck [::1:43792] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:05:56.258499574Z 1798049156: New connection from ::1:58872 on port 1883.
+mosquitto-1  | 2026-12-23T18:05:56.258701293Z 1798049156: New client connected from ::1:58872 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:05:56.303940614Z 1798049156: Client healthcheck [::1:58872] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:06.355042636Z 1798049166: New connection from ::1:43704 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:06.355320807Z 1798049166: New client connected from ::1:43704 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:06.395784425Z 1798049166: Client healthcheck [::1:43704] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:16.442840002Z 1798049176: New connection from ::1:42518 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:16.443111658Z 1798049176: New client connected from ::1:42518 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:16.483826443Z 1798049176: Client healthcheck [::1:42518] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:26.531847759Z 1798049186: New connection from ::1:55440 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:26.532202132Z 1798049186: New client connected from ::1:55440 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:26.576016914Z 1798049186: Client healthcheck [::1:55440] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:36.629557259Z 1798049196: New connection from ::1:50024 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:36.629860054Z 1798049196: New client connected from ::1:50024 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:36.672027490Z 1798049196: Client healthcheck [::1:50024] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:46.722215076Z 1798049206: New connection from ::1:45134 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:46.722525172Z 1798049206: New client connected from ::1:45134 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:46.764006825Z 1798049206: Client healthcheck [::1:45134] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:06:56.813188898Z 1798049216: New connection from ::1:59152 on port 1883.
+mosquitto-1  | 2026-12-23T18:06:56.813507147Z 1798049216: New client connected from ::1:59152 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:06:56.855986132Z 1798049216: Client healthcheck [::1:59152] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:06.901693634Z 1798049226: New connection from ::1:40240 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:06.901898545Z 1798049226: New client connected from ::1:40240 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:06.947954150Z 1798049226: Client healthcheck [::1:40240] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:16.994397594Z 1798049236: New connection from ::1:43952 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:16.994704254Z 1798049236: New client connected from ::1:43952 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:17.035832629Z 1798049237: Client healthcheck [::1:43952] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:27.085452780Z 1798049247: New connection from ::1:52696 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:27.085916412Z 1798049247: New client connected from ::1:52696 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:27.127962138Z 1798049247: Client healthcheck [::1:52696] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:37.176050447Z 1798049257: New connection from ::1:37900 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:37.176384686Z 1798049257: New client connected from ::1:37900 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:37.219923226Z 1798049257: Client healthcheck [::1:37900] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:47.267595718Z 1798049267: New connection from ::1:38834 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:47.267881787Z 1798049267: New client connected from ::1:38834 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:47.315958302Z 1798049267: Client healthcheck [::1:38834] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:07:57.367104553Z 1798049277: New connection from ::1:48416 on port 1883.
+mosquitto-1  | 2026-12-23T18:07:57.367357605Z 1798049277: New client connected from ::1:48416 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:07:57.407957858Z 1798049277: Client healthcheck [::1:48416] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:07.455604036Z 1798049287: New connection from ::1:60138 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:07.456000860Z 1798049287: New client connected from ::1:60138 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:07.499994327Z 1798049287: Client healthcheck [::1:60138] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:17.546608324Z 1798049297: New connection from ::1:43318 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:17.546938174Z 1798049297: New client connected from ::1:43318 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:17.587936995Z 1798049297: Client healthcheck [::1:43318] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:27.643678214Z 1798049307: New connection from ::1:52434 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:27.644184808Z 1798049307: New client connected from ::1:52434 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:27.687863352Z 1798049307: Client healthcheck [::1:52434] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:37.735604352Z 1798049317: New connection from ::1:33552 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:37.735930248Z 1798049317: New client connected from ::1:33552 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:37.780012105Z 1798049317: Client healthcheck [::1:33552] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:47.826595815Z 1798049327: New connection from ::1:47128 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:47.826776780Z 1798049327: New client connected from ::1:47128 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:47.868026910Z 1798049327: Client healthcheck [::1:47128] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:08:57.915656975Z 1798049337: New connection from ::1:45572 on port 1883.
+mosquitto-1  | 2026-12-23T18:08:57.916124454Z 1798049337: New client connected from ::1:45572 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:08:57.959894333Z 1798049337: Client healthcheck [::1:45572] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:08.013006190Z 1798049348: New connection from ::1:57370 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:08.013410428Z 1798049348: New client connected from ::1:57370 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:08.059908237Z 1798049348: Client healthcheck [::1:57370] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:18.111350440Z 1798049358: New connection from ::1:38846 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:18.111885643Z 1798049358: New client connected from ::1:38846 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:18.156039208Z 1798049358: Client healthcheck [::1:38846] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:28.204842064Z 1798049368: New connection from ::1:41682 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:28.205301139Z 1798049368: New client connected from ::1:41682 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:28.248009642Z 1798049368: Client healthcheck [::1:41682] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:38.316078343Z 1798049378: New connection from ::1:37018 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:38.316644564Z 1798049378: New client connected from ::1:37018 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:38.360035800Z 1798049378: Client healthcheck [::1:37018] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:48.417576276Z 1798049388: New connection from ::1:46276 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:48.417940078Z 1798049388: New client connected from ::1:46276 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:48.459936658Z 1798049388: Client healthcheck [::1:46276] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:09:58.508978867Z 1798049398: New connection from ::1:57682 on port 1883.
+mosquitto-1  | 2026-12-23T18:09:58.509351485Z 1798049398: New client connected from ::1:57682 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:09:58.551992686Z 1798049398: Client healthcheck [::1:57682] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:08.601168703Z 1798049408: New connection from ::1:50808 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:08.601611123Z 1798049408: New client connected from ::1:50808 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:08.643955651Z 1798049408: Client healthcheck [::1:50808] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:18.720959722Z 1798049418: New connection from ::1:50328 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:18.721654119Z 1798049418: New client connected from ::1:50328 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:18.764179761Z 1798049418: Client healthcheck [::1:50328] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:28.817176344Z 1798049428: New connection from ::1:46398 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:28.817673250Z 1798049428: New client connected from ::1:46398 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:28.859789273Z 1798049428: Client healthcheck [::1:46398] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:38.911856937Z 1798049438: New connection from ::1:59562 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:38.912457858Z 1798049438: New client connected from ::1:59562 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:38.955953690Z 1798049438: Client healthcheck [::1:59562] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:49.055254105Z 1798049449: New connection from ::1:51584 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:49.055526448Z 1798049449: New client connected from ::1:51584 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:49.099904333Z 1798049449: Client healthcheck [::1:51584] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:10:59.146621186Z 1798049459: New connection from ::1:55000 on port 1883.
+mosquitto-1  | 2026-12-23T18:10:59.147007094Z 1798049459: New client connected from ::1:55000 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:10:59.187899323Z 1798049459: Client healthcheck [::1:55000] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:09.241646456Z 1798049469: New connection from ::1:60974 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:09.241992167Z 1798049469: New client connected from ::1:60974 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:09.283979185Z 1798049469: Client healthcheck [::1:60974] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:19.336638445Z 1798049479: New connection from ::1:41530 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:19.337159622Z 1798049479: New client connected from ::1:41530 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:19.383885547Z 1798049479: Client healthcheck [::1:41530] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:29.431167210Z 1798049489: New connection from ::1:42026 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:29.431382180Z 1798049489: New client connected from ::1:42026 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:29.475912742Z 1798049489: Client healthcheck [::1:42026] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:39.527653426Z 1798049499: New connection from ::1:48966 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:39.528215633Z 1798049499: New client connected from ::1:48966 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:39.572020794Z 1798049499: Client healthcheck [::1:48966] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:49.629408469Z 1798049509: New connection from ::1:52492 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:49.629853445Z 1798049509: New client connected from ::1:52492 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:49.675943723Z 1798049509: Client healthcheck [::1:52492] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:11:59.738334022Z 1798049519: New connection from ::1:56134 on port 1883.
+mosquitto-1  | 2026-12-23T18:11:59.738667022Z 1798049519: New client connected from ::1:56134 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:11:59.779816734Z 1798049519: Client healthcheck [::1:56134] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:12:09.845960252Z 1798049529: New connection from ::1:47226 on port 1883.
+mosquitto-1  | 2026-12-23T18:12:09.846245697Z 1798049529: New client connected from ::1:47226 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:12:09.887785314Z 1798049529: Client healthcheck [::1:47226] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:12:19.940986362Z 1798049539: New connection from ::1:48360 on port 1883.
+mosquitto-1  | 2026-12-23T18:12:19.941326998Z 1798049539: New client connected from ::1:48360 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:12:19.984030264Z 1798049539: Client healthcheck [::1:48360] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:12:30.033314002Z 1798049550: New connection from ::1:46012 on port 1883.
+mosquitto-1  | 2026-12-23T18:12:30.033627557Z 1798049550: New client connected from ::1:46012 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:12:30.079868947Z 1798049550: Client healthcheck [::1:46012] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:12:40.130353220Z 1798049560: New connection from ::1:48428 on port 1883.
+mosquitto-1  | 2026-12-23T18:12:40.130865970Z 1798049560: New client connected from ::1:48428 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:12:40.171904562Z 1798049560: Client healthcheck [::1:48428] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:12:50.219236694Z 1798049570: New connection from ::1:44346 on port 1883.
+mosquitto-1  | 2026-12-23T18:12:50.219712868Z 1798049570: New client connected from ::1:44346 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:12:50.263929145Z 1798049570: Client healthcheck [::1:44346] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:00.309800156Z 1798049580: New connection from ::1:34256 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:00.310103281Z 1798049580: New client connected from ::1:34256 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:00.352108518Z 1798049580: Client healthcheck [::1:34256] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:10.400599021Z 1798049590: New connection from ::1:54812 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:10.400892086Z 1798049590: New client connected from ::1:54812 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:10.443828375Z 1798049590: Client healthcheck [::1:54812] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:20.494441996Z 1798049600: New connection from ::1:45230 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:20.494901013Z 1798049600: New client connected from ::1:45230 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:20.535910150Z 1798049600: Client healthcheck [::1:45230] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:30.582127116Z 1798049610: New connection from ::1:56160 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:30.582381052Z 1798049610: New client connected from ::1:56160 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:30.623917703Z 1798049610: Client healthcheck [::1:56160] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:40.671027952Z 1798049620: New connection from ::1:38078 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:40.671669400Z 1798049620: New client connected from ::1:38078 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:40.715984602Z 1798049620: Client healthcheck [::1:38078] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:13:50.763859428Z 1798049630: New connection from ::1:43314 on port 1883.
+mosquitto-1  | 2026-12-23T18:13:50.764109877Z 1798049630: New client connected from ::1:43314 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:13:50.808055579Z 1798049630: Client healthcheck [::1:43314] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:00.855962215Z 1798049640: New connection from ::1:47050 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:00.856359993Z 1798049640: New client connected from ::1:47050 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:00.899941313Z 1798049640: Client healthcheck [::1:47050] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:10.945871664Z 1798049650: New connection from ::1:47552 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:10.946061242Z 1798049650: New client connected from ::1:47552 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:10.987977013Z 1798049650: Client healthcheck [::1:47552] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:21.035243451Z 1798049661: New connection from ::1:59482 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:21.035609670Z 1798049661: New client connected from ::1:59482 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:21.079947075Z 1798049661: Client healthcheck [::1:59482] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:31.125517812Z 1798049671: New connection from ::1:36482 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:31.125798575Z 1798049671: New client connected from ::1:36482 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:31.168057323Z 1798049671: Client healthcheck [::1:36482] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:41.215860536Z 1798049681: New connection from ::1:41428 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:41.216157720Z 1798049681: New client connected from ::1:41428 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:41.260010596Z 1798049681: Client healthcheck [::1:41428] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:14:51.308552237Z 1798049691: New connection from ::1:54182 on port 1883.
+mosquitto-1  | 2026-12-23T18:14:51.308918174Z 1798049691: New client connected from ::1:54182 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:14:51.352087468Z 1798049691: Client healthcheck [::1:54182] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:01.398646634Z 1798049701: New connection from ::1:52356 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:01.399056369Z 1798049701: New client connected from ::1:52356 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:01.439900025Z 1798049701: Client healthcheck [::1:52356] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:11.486030448Z 1798049711: New connection from ::1:47262 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:11.486252708Z 1798049711: New client connected from ::1:47262 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:11.528037312Z 1798049711: Client healthcheck [::1:47262] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:21.574639846Z 1798049721: New connection from ::1:49804 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:21.574886802Z 1798049721: New client connected from ::1:49804 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:21.615958021Z 1798049721: Client healthcheck [::1:49804] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:31.668445329Z 1798049731: New connection from ::1:50862 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:31.668976496Z 1798049731: New client connected from ::1:50862 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:31.711990406Z 1798049731: Client healthcheck [::1:50862] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:41.767061289Z 1798049741: New connection from ::1:52774 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:41.767343276Z 1798049741: New client connected from ::1:52774 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:41.811906116Z 1798049741: Client healthcheck [::1:52774] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:15:51.858189904Z 1798049751: New connection from ::1:43640 on port 1883.
+mosquitto-1  | 2026-12-23T18:15:51.858460974Z 1798049751: New client connected from ::1:43640 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:15:51.903959071Z 1798049751: Client healthcheck [::1:43640] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:01.953060990Z 1798049761: New connection from ::1:56198 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:01.953283868Z 1798049761: New client connected from ::1:56198 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:01.995917948Z 1798049761: Client healthcheck [::1:56198] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:12.050630178Z 1798049772: New connection from ::1:51572 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:12.050999929Z 1798049772: New client connected from ::1:51572 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:12.091939916Z 1798049772: Client healthcheck [::1:51572] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:22.139006090Z 1798049782: New connection from ::1:48408 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:22.139345287Z 1798049782: New client connected from ::1:48408 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:22.183832213Z 1798049782: Client healthcheck [::1:48408] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:32.229429234Z 1798049792: New connection from ::1:51134 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:32.229715199Z 1798049792: New client connected from ::1:51134 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:32.275951714Z 1798049792: Client healthcheck [::1:51134] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:42.324500500Z 1798049802: New connection from ::1:50460 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:42.324971184Z 1798049802: New client connected from ::1:50460 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:42.368037814Z 1798049802: Client healthcheck [::1:50460] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:16:52.416454602Z 1798049812: New connection from ::1:52422 on port 1883.
+mosquitto-1  | 2026-12-23T18:16:52.416789184Z 1798049812: New client connected from ::1:52422 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:16:52.460026300Z 1798049812: Client healthcheck [::1:52422] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:02.509599082Z 1798049822: New connection from ::1:58764 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:02.510047659Z 1798049822: New client connected from ::1:58764 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:02.556029714Z 1798049822: Client healthcheck [::1:58764] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:12.607280589Z 1798049832: New connection from ::1:37242 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:12.607812802Z 1798049832: New client connected from ::1:37242 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:12.655911819Z 1798049832: Client healthcheck [::1:37242] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:22.703139120Z 1798049842: New connection from ::1:54494 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:22.703502827Z 1798049842: New client connected from ::1:54494 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:22.748032017Z 1798049842: Client healthcheck [::1:54494] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:32.793991699Z 1798049852: New connection from ::1:49528 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:32.794368150Z 1798049852: New client connected from ::1:49528 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:32.835920079Z 1798049852: Client healthcheck [::1:49528] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:42.883479964Z 1798049862: New connection from ::1:59364 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:42.883874112Z 1798049862: New client connected from ::1:59364 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:42.931927774Z 1798049862: Client healthcheck [::1:59364] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:17:52.978449327Z 1798049872: New connection from ::1:42164 on port 1883.
+mosquitto-1  | 2026-12-23T18:17:52.978894184Z 1798049872: New client connected from ::1:42164 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:17:53.019911333Z 1798049873: Client healthcheck [::1:42164] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:03.065954829Z 1798049883: New connection from ::1:53472 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:03.066179695Z 1798049883: New client connected from ::1:53472 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:03.108017472Z 1798049883: Client healthcheck [::1:53472] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:13.154913850Z 1798049893: New connection from ::1:56858 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:13.155327278Z 1798049893: New client connected from ::1:56858 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:13.199915154Z 1798049893: Client healthcheck [::1:56858] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:23.248347179Z 1798049903: New connection from ::1:36706 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:23.248721322Z 1798049903: New client connected from ::1:36706 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:23.295916310Z 1798049903: Client healthcheck [::1:36706] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:33.346838788Z 1798049913: New connection from ::1:33944 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:33.347354355Z 1798049913: New client connected from ::1:33944 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:33.395984672Z 1798049913: Client healthcheck [::1:33944] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:43.446614453Z 1798049923: New connection from ::1:52364 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:43.447023983Z 1798049923: New client connected from ::1:52364 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:43.488048857Z 1798049923: Client healthcheck [::1:52364] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:18:53.535546312Z 1798049933: New connection from ::1:41230 on port 1883.
+mosquitto-1  | 2026-12-23T18:18:53.535959391Z 1798049933: New client connected from ::1:41230 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:18:53.579901766Z 1798049933: Client healthcheck [::1:41230] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:03.627667214Z 1798049943: New connection from ::1:43182 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:03.628108297Z 1798049943: New client connected from ::1:43182 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:03.675978861Z 1798049943: Client healthcheck [::1:43182] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:13.722339815Z 1798049953: New connection from ::1:53850 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:13.722611765Z 1798049953: New client connected from ::1:53850 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:13.763957590Z 1798049953: Client healthcheck [::1:53850] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:23.810255498Z 1798049963: New connection from ::1:55962 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:23.810605598Z 1798049963: New client connected from ::1:55962 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:23.856090316Z 1798049963: Client healthcheck [::1:55962] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:33.904387304Z 1798049973: New connection from ::1:60882 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:33.904782700Z 1798049973: New client connected from ::1:60882 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:33.952104958Z 1798049973: Client healthcheck [::1:60882] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:43.998981127Z 1798049983: New connection from ::1:59540 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:43.999340804Z 1798049983: New client connected from ::1:59540 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:44.039877100Z 1798049984: Client healthcheck [::1:59540] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:19:54.089351651Z 1798049994: New connection from ::1:43364 on port 1883.
+mosquitto-1  | 2026-12-23T18:19:54.089763974Z 1798049994: New client connected from ::1:43364 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:19:54.131945709Z 1798049994: Client healthcheck [::1:43364] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:04.178491403Z 1798050004: New connection from ::1:48806 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:04.178833251Z 1798050004: New client connected from ::1:48806 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:04.219932264Z 1798050004: Client healthcheck [::1:48806] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:14.269439982Z 1798050014: New connection from ::1:36126 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:14.269857271Z 1798050014: New client connected from ::1:36126 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:14.311966357Z 1798050014: Client healthcheck [::1:36126] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:24.362460396Z 1798050024: New connection from ::1:34628 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:24.362869677Z 1798050024: New client connected from ::1:34628 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:24.403834912Z 1798050024: Client healthcheck [::1:34628] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:34.452184942Z 1798050034: New connection from ::1:37620 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:34.452518963Z 1798050034: New client connected from ::1:37620 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:34.495960183Z 1798050034: Client healthcheck [::1:37620] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:44.545054527Z 1798050044: New connection from ::1:42388 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:44.545476009Z 1798050044: New client connected from ::1:42388 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:44.587871391Z 1798050044: Client healthcheck [::1:42388] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:20:54.638580291Z 1798050054: New connection from ::1:42972 on port 1883.
+mosquitto-1  | 2026-12-23T18:20:54.639144333Z 1798050054: New client connected from ::1:42972 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:20:54.683844692Z 1798050054: Client healthcheck [::1:42972] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:04.731141343Z 1798050064: New connection from ::1:44078 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:04.731466647Z 1798050064: New client connected from ::1:44078 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:04.775929061Z 1798050064: Client healthcheck [::1:44078] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:14.863318053Z 1798050074: New connection from ::1:50552 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:14.863840760Z 1798050074: New client connected from ::1:50552 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:14.907756974Z 1798050074: Client healthcheck [::1:50552] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:24.955526676Z 1798050084: New connection from ::1:40308 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:24.956194228Z 1798050084: New client connected from ::1:40308 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:24.999912884Z 1798050084: Client healthcheck [::1:40308] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:35.047600518Z 1798050095: New connection from ::1:39526 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:35.047992859Z 1798050095: New client connected from ::1:39526 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:35.095984371Z 1798050095: Client healthcheck [::1:39526] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:45.142830777Z 1798050105: New connection from ::1:44190 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:45.143091682Z 1798050105: New client connected from ::1:44190 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:45.183871292Z 1798050105: Client healthcheck [::1:44190] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:21:55.240353518Z 1798050115: New connection from ::1:49424 on port 1883.
+mosquitto-1  | 2026-12-23T18:21:55.240728573Z 1798050115: New client connected from ::1:49424 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:21:55.283948922Z 1798050115: Client healthcheck [::1:49424] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:05.331406917Z 1798050125: New connection from ::1:42406 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:05.331856262Z 1798050125: New client connected from ::1:42406 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:05.376003756Z 1798050125: Client healthcheck [::1:42406] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:15.425066254Z 1798050135: New connection from ::1:39420 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:15.425364243Z 1798050135: New client connected from ::1:39420 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:15.467928240Z 1798050135: Client healthcheck [::1:39420] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:25.517996770Z 1798050145: New connection from ::1:58356 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:25.518428567Z 1798050145: New client connected from ::1:58356 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:25.560088922Z 1798050145: Client healthcheck [::1:58356] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:35.606803843Z 1798050155: New connection from ::1:45794 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:35.607147259Z 1798050155: New client connected from ::1:45794 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:35.647954260Z 1798050155: Client healthcheck [::1:45794] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:45.697143266Z 1798050165: New connection from ::1:40656 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:45.697318677Z 1798050165: New client connected from ::1:40656 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:45.739846462Z 1798050165: Client healthcheck [::1:40656] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:22:55.792787380Z 1798050175: New connection from ::1:49650 on port 1883.
+mosquitto-1  | 2026-12-23T18:22:55.793260936Z 1798050175: New client connected from ::1:49650 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:22:55.835850641Z 1798050175: Client healthcheck [::1:49650] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:05.882611377Z 1798050185: New connection from ::1:53016 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:05.883198332Z 1798050185: New client connected from ::1:53016 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:05.924028484Z 1798050185: Client healthcheck [::1:53016] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:15.973337717Z 1798050195: New connection from ::1:47528 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:15.973759859Z 1798050195: New client connected from ::1:47528 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:16.020137774Z 1798050196: Client healthcheck [::1:47528] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:26.072381490Z 1798050206: New connection from ::1:54286 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:26.072688846Z 1798050206: New client connected from ::1:54286 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:26.116015452Z 1798050206: Client healthcheck [::1:54286] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:36.172245144Z 1798050216: New connection from ::1:35226 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:36.172703798Z 1798050216: New client connected from ::1:35226 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:36.216868512Z 1798050216: Client healthcheck [::1:35226] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:46.264848393Z 1798050226: New connection from ::1:57982 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:46.265095712Z 1798050226: New client connected from ::1:57982 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:46.308004913Z 1798050226: Client healthcheck [::1:57982] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:23:56.355511972Z 1798050236: New connection from ::1:42396 on port 1883.
+mosquitto-1  | 2026-12-23T18:23:56.355776148Z 1798050236: New client connected from ::1:42396 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:23:56.403975122Z 1798050236: Client healthcheck [::1:42396] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:06.451281228Z 1798050246: New connection from ::1:45080 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:06.451575955Z 1798050246: New client connected from ::1:45080 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:06.496102108Z 1798050246: Client healthcheck [::1:45080] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:16.615695191Z 1798050256: New connection from ::1:40362 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:16.615955192Z 1798050256: New client connected from ::1:40362 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:16.659894196Z 1798050256: Client healthcheck [::1:40362] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:26.710353287Z 1798050266: New connection from ::1:42186 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:26.710680236Z 1798050266: New client connected from ::1:42186 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:26.755998888Z 1798050266: Client healthcheck [::1:42186] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:36.803394168Z 1798050276: New connection from ::1:44168 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:36.803856018Z 1798050276: New client connected from ::1:44168 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:36.848052792Z 1798050276: Client healthcheck [::1:44168] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:46.897727467Z 1798050286: New connection from ::1:45352 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:46.898100199Z 1798050286: New client connected from ::1:45352 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:46.939852462Z 1798050286: Client healthcheck [::1:45352] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:24:56.986722120Z 1798050296: New connection from ::1:34554 on port 1883.
+mosquitto-1  | 2026-12-23T18:24:56.986943908Z 1798050296: New client connected from ::1:34554 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:24:57.031916432Z 1798050297: Client healthcheck [::1:34554] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:07.081569409Z 1798050307: New connection from ::1:35692 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:07.081740914Z 1798050307: New client connected from ::1:35692 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:07.127994422Z 1798050307: Client healthcheck [::1:35692] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:17.176956383Z 1798050317: New connection from ::1:57096 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:17.177199655Z 1798050317: New client connected from ::1:57096 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:17.219958906Z 1798050317: Client healthcheck [::1:57096] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:27.265971517Z 1798050327: New connection from ::1:45918 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:27.266237745Z 1798050327: New client connected from ::1:45918 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:27.307930224Z 1798050327: Client healthcheck [::1:45918] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:37.354543630Z 1798050337: New connection from ::1:40634 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:37.354903712Z 1798050337: New client connected from ::1:40634 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:37.395959620Z 1798050337: Client healthcheck [::1:40634] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:47.445965372Z 1798050347: New connection from ::1:34816 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:47.446276847Z 1798050347: New client connected from ::1:34816 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:47.487940748Z 1798050347: Client healthcheck [::1:34816] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:25:57.551097670Z 1798050357: New connection from ::1:38568 on port 1883.
+mosquitto-1  | 2026-12-23T18:25:57.551581720Z 1798050357: New client connected from ::1:38568 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:25:57.596037482Z 1798050357: Client healthcheck [::1:38568] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:07.642763566Z 1798050367: New connection from ::1:54364 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:07.642982696Z 1798050367: New client connected from ::1:54364 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:07.683994152Z 1798050367: Client healthcheck [::1:54364] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:17.732267815Z 1798050377: New connection from ::1:54588 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:17.732494985Z 1798050377: New client connected from ::1:54588 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:17.776001646Z 1798050377: Client healthcheck [::1:54588] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:27.841766501Z 1798050387: New connection from ::1:51368 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:27.841962559Z 1798050387: New client connected from ::1:51368 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:27.883801027Z 1798050387: Client healthcheck [::1:51368] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:37.943025235Z 1798050397: New connection from ::1:44270 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:37.943281813Z 1798050397: New client connected from ::1:44270 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:37.983927718Z 1798050397: Client healthcheck [::1:44270] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:48.032996674Z 1798050408: New connection from ::1:40100 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:48.033355201Z 1798050408: New client connected from ::1:40100 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:48.076045370Z 1798050408: Client healthcheck [::1:40100] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:26:58.122614575Z 1798050418: New connection from ::1:33962 on port 1883.
+mosquitto-1  | 2026-12-23T18:26:58.122847598Z 1798050418: New client connected from ::1:33962 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:26:58.163924266Z 1798050418: Client healthcheck [::1:33962] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:08.210160867Z 1798050428: New connection from ::1:57344 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:08.210600922Z 1798050428: New client connected from ::1:57344 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:08.251895178Z 1798050428: Client healthcheck [::1:57344] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:18.303933887Z 1798050438: New connection from ::1:57550 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:18.304333726Z 1798050438: New client connected from ::1:57550 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:18.348087240Z 1798050438: Client healthcheck [::1:57550] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:28.395245418Z 1798050448: New connection from ::1:60050 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:28.395512237Z 1798050448: New client connected from ::1:60050 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:28.439854542Z 1798050448: Client healthcheck [::1:60050] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:38.486795233Z 1798050458: New connection from ::1:45980 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:38.487050674Z 1798050458: New client connected from ::1:45980 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:38.528026636Z 1798050458: Client healthcheck [::1:45980] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:48.573416836Z 1798050468: New connection from ::1:56568 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:48.573747083Z 1798050468: New client connected from ::1:56568 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:48.616089227Z 1798050468: Client healthcheck [::1:56568] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:27:58.661916708Z 1798050478: New connection from ::1:36912 on port 1883.
+mosquitto-1  | 2026-12-23T18:27:58.662126263Z 1798050478: New client connected from ::1:36912 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:27:58.703946022Z 1798050478: Client healthcheck [::1:36912] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:08.751869028Z 1798050488: New connection from ::1:42600 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:08.752353899Z 1798050488: New client connected from ::1:42600 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:08.796122461Z 1798050488: Client healthcheck [::1:42600] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:18.844949197Z 1798050498: New connection from ::1:60176 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:18.845318607Z 1798050498: New client connected from ::1:60176 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:18.888032543Z 1798050498: Client healthcheck [::1:60176] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:28.971588157Z 1798050508: New connection from ::1:59548 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:28.971989974Z 1798050508: New client connected from ::1:59548 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:29.015819058Z 1798050509: Client healthcheck [::1:59548] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:38.555889683Z 1798050518: New connection from ::1:52248 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:38.556182051Z 1798050518: New client connected from ::1:52248 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:38.596689256Z 1798050518: Client healthcheck [::1:52248] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:48.647566192Z 1798050528: New connection from ::1:41012 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:48.647964002Z 1798050528: New client connected from ::1:41012 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:48.693055893Z 1798050528: Client healthcheck [::1:41012] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:28:58.740896933Z 1798050538: New connection from ::1:51230 on port 1883.
+mosquitto-1  | 2026-12-23T18:28:58.741378184Z 1798050538: New client connected from ::1:51230 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:28:58.784901120Z 1798050538: Client healthcheck [::1:51230] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:08.833660047Z 1798050548: New connection from ::1:41380 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:08.834053723Z 1798050548: New client connected from ::1:41380 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:08.876800700Z 1798050548: Client healthcheck [::1:41380] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:18.926297568Z 1798050558: New connection from ::1:53634 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:18.926532894Z 1798050558: New client connected from ::1:53634 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:18.969042063Z 1798050558: Client healthcheck [::1:53634] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:29.016455343Z 1798050569: New connection from ::1:57224 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:29.016769461Z 1798050569: New client connected from ::1:57224 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:29.064856431Z 1798050569: Client healthcheck [::1:57224] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:39.116140098Z 1798050579: New connection from ::1:46440 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:39.116443558Z 1798050579: New client connected from ::1:46440 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:39.160934228Z 1798050579: Client healthcheck [::1:46440] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:49.217103660Z 1798050589: New connection from ::1:53500 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:49.217395385Z 1798050589: New client connected from ::1:53500 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:49.260911786Z 1798050589: Client healthcheck [::1:53500] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:29:59.311986742Z 1798050599: New connection from ::1:33724 on port 1883.
+mosquitto-1  | 2026-12-23T18:29:59.312290014Z 1798050599: New client connected from ::1:33724 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:29:59.356977983Z 1798050599: Client healthcheck [::1:33724] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:09.411472273Z 1798050609: New connection from ::1:49512 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:09.412320627Z 1798050609: New client connected from ::1:49512 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:09.453101385Z 1798050609: Client healthcheck [::1:49512] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:19.504986853Z 1798050619: New connection from ::1:37612 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:19.505370087Z 1798050619: New client connected from ::1:37612 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:19.552894650Z 1798050619: Client healthcheck [::1:37612] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:29.604508806Z 1798050629: New connection from ::1:34564 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:29.604927547Z 1798050629: New client connected from ::1:34564 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:29.648856951Z 1798050629: Client healthcheck [::1:34564] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:39.705690033Z 1798050639: New connection from ::1:34164 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:39.706078057Z 1798050639: New client connected from ::1:34164 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:39.748899995Z 1798050639: Client healthcheck [::1:34164] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:49.817911205Z 1798050649: New connection from ::1:33700 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:49.818417119Z 1798050649: New client connected from ::1:33700 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:49.860948880Z 1798050649: Client healthcheck [::1:33700] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:30:59.909050734Z 1798050659: New connection from ::1:35768 on port 1883.
+mosquitto-1  | 2026-12-23T18:30:59.909518261Z 1798050659: New client connected from ::1:35768 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:30:59.953129392Z 1798050659: Client healthcheck [::1:35768] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:31:10.002093424Z 1798050670: New connection from ::1:44140 on port 1883.
+mosquitto-1  | 2026-12-23T18:31:10.002436983Z 1798050670: New client connected from ::1:44140 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:31:10.045012316Z 1798050670: Client healthcheck [::1:44140] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:31:20.096656148Z 1798050680: New connection from ::1:50578 on port 1883.
+mosquitto-1  | 2026-12-23T18:31:20.096975214Z 1798050680: New client connected from ::1:50578 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:31:20.141011284Z 1798050680: Client healthcheck [::1:50578] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:31:30.192742929Z 1798050690: New connection from ::1:55418 on port 1883.
+mosquitto-1  | 2026-12-23T18:31:30.193049489Z 1798050690: New client connected from ::1:55418 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:31:30.237076736Z 1798050690: Client healthcheck [::1:55418] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:31:40.284561525Z 1798050700: New connection from ::1:39248 on port 1883.
+mosquitto-1  | 2026-12-23T18:31:40.284896662Z 1798050700: New client connected from ::1:39248 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:31:40.328997489Z 1798050700: Client healthcheck [::1:39248] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:31:50.375988383Z 1798050710: New connection from ::1:40424 on port 1883.
+mosquitto-1  | 2026-12-23T18:31:50.376211092Z 1798050710: New client connected from ::1:40424 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:31:50.420982248Z 1798050710: Client healthcheck [::1:40424] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:00.467752918Z 1798050720: New connection from ::1:37036 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:00.467954730Z 1798050720: New client connected from ::1:37036 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:00.513032049Z 1798050720: Client healthcheck [::1:37036] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:10.561551102Z 1798050730: New connection from ::1:39858 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:10.561794897Z 1798050730: New client connected from ::1:39858 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:10.604948978Z 1798050730: Client healthcheck [::1:39858] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:20.155856993Z 1798050740: New connection from ::1:42754 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:20.156241108Z 1798050740: New client connected from ::1:42754 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:20.203267086Z 1798050740: Client healthcheck [::1:42754] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:30.260477892Z 1798050750: New connection from ::1:52148 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:30.261292123Z 1798050750: New client connected from ::1:52148 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:30.303188958Z 1798050750: Client healthcheck [::1:52148] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:40.353048134Z 1798050760: New connection from ::1:39310 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:40.353320955Z 1798050760: New client connected from ::1:39310 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:40.395309236Z 1798050760: Client healthcheck [::1:39310] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:32:47.695010709Z 1798050767: New connection from 172.18.0.1:38162 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:47.697186170Z 1798050767: New client connected from 172.18.0.1:38162 as auto-5AC4638A-6334-99CD-EA57-910CA58C72CF (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:50.446208263Z 1798050770: New connection from ::1:42628 on port 1883.
+mosquitto-1  | 2026-12-23T18:32:50.446585260Z 1798050770: New client connected from ::1:42628 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:32:50.487386001Z 1798050770: Client healthcheck [::1:42628] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:00.584877958Z 1798050780: New connection from ::1:51502 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:00.585476169Z 1798050780: New client connected from ::1:51502 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:00.627651495Z 1798050780: Client healthcheck [::1:51502] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:10.687348585Z 1798050790: New connection from ::1:34234 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:10.687693093Z 1798050790: New client connected from ::1:34234 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:10.731183926Z 1798050790: Client healthcheck [::1:34234] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:20.781676392Z 1798050800: New connection from ::1:41376 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:20.782164789Z 1798050800: New client connected from ::1:41376 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:20.827194697Z 1798050800: Client healthcheck [::1:41376] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:30.879588067Z 1798050810: New connection from ::1:48372 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:30.880000752Z 1798050810: New client connected from ::1:48372 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:30.923260525Z 1798050810: Client healthcheck [::1:48372] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:40.979630871Z 1798050820: New connection from ::1:42804 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:40.980112063Z 1798050820: New client connected from ::1:42804 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:41.023285354Z 1798050821: Client healthcheck [::1:42804] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:33:50.559956782Z 1798050830: New connection from ::1:59570 on port 1883.
+mosquitto-1  | 2026-12-23T18:33:50.560251699Z 1798050830: New client connected from ::1:59570 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:33:50.605382673Z 1798050830: Client healthcheck [::1:59570] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:00.652778099Z 1798050840: New connection from ::1:33248 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:00.653162510Z 1798050840: New client connected from ::1:33248 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:00.697394859Z 1798050840: Client healthcheck [::1:33248] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:10.744858208Z 1798050850: New connection from ::1:42164 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:10.745439040Z 1798050850: New client connected from ::1:42164 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:10.789560352Z 1798050850: Client healthcheck [::1:42164] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:20.841035768Z 1798050860: New connection from ::1:40786 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:20.841409181Z 1798050860: New client connected from ::1:40786 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:20.886218668Z 1798050860: Client healthcheck [::1:40786] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:30.518521314Z 1798050870: New connection from ::1:56840 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:30.518892254Z 1798050870: New client connected from ::1:56840 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:30.566681966Z 1798050870: Client healthcheck [::1:56840] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:40.615190481Z 1798050880: New connection from ::1:51332 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:40.615563431Z 1798050880: New client connected from ::1:51332 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:40.659014684Z 1798050880: Client healthcheck [::1:51332] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:34:50.727213302Z 1798050890: New connection from ::1:49088 on port 1883.
+mosquitto-1  | 2026-12-23T18:34:50.727799533Z 1798050890: New client connected from ::1:49088 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:34:50.775279469Z 1798050890: Client healthcheck [::1:49088] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:00.183593638Z 1798050900: New connection from ::1:42652 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:00.183996389Z 1798050900: New client connected from ::1:42652 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:00.231090689Z 1798050900: Client healthcheck [::1:42652] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:10.291390338Z 1798050910: New connection from ::1:47148 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:10.291892460Z 1798050910: New client connected from ::1:47148 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:10.335158928Z 1798050910: Client healthcheck [::1:47148] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:20.383631609Z 1798050920: New connection from ::1:57762 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:20.384012325Z 1798050920: New client connected from ::1:57762 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:20.426952640Z 1798050920: Client healthcheck [::1:57762] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:30.635031284Z 1798050930: New connection from ::1:50712 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:30.635668144Z 1798050930: New client connected from ::1:50712 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:30.678967769Z 1798050930: Client healthcheck [::1:50712] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:40.896731541Z 1798050940: New connection from ::1:42588 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:40.896861735Z 1798050940: New client connected from ::1:42588 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:40.932751505Z 1798050940: Client healthcheck [::1:42588] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:35:51.050650429Z 1798050951: New connection from ::1:52200 on port 1883.
+mosquitto-1  | 2026-12-23T18:35:51.051222012Z 1798050951: New client connected from ::1:52200 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:35:51.095189647Z 1798050951: Client healthcheck [::1:52200] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:00.647739211Z 1798050960: New connection from ::1:48414 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:00.648543865Z 1798050960: New client connected from ::1:48414 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:00.689969197Z 1798050960: Client healthcheck [::1:48414] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:10.808054463Z 1798050970: New connection from ::1:60030 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:10.808616874Z 1798050970: New client connected from ::1:60030 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:10.849951336Z 1798050970: Client healthcheck [::1:60030] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:20.912094795Z 1798050980: New connection from ::1:33300 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:20.912516272Z 1798050980: New client connected from ::1:33300 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:20.954289108Z 1798050980: Client healthcheck [::1:33300] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:30.517566019Z 1798050990: New connection from ::1:35296 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:30.518070875Z 1798050990: New client connected from ::1:35296 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:30.563960550Z 1798050990: Client healthcheck [::1:35296] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:40.626600965Z 1798051000: New connection from ::1:38194 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:40.627091961Z 1798051000: New client connected from ::1:38194 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:40.667799565Z 1798051000: Client healthcheck [::1:38194] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:36:50.724243365Z 1798051010: New connection from ::1:35622 on port 1883.
+mosquitto-1  | 2026-12-23T18:36:50.724686360Z 1798051010: New client connected from ::1:35622 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:36:50.771958064Z 1798051010: Client healthcheck [::1:35622] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:00.823861151Z 1798051020: New connection from ::1:39850 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:00.824274135Z 1798051020: New client connected from ::1:39850 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:00.867903916Z 1798051020: Client healthcheck [::1:39850] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:10.333736623Z 1798051030: New connection from ::1:59182 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:10.334124373Z 1798051030: New client connected from ::1:59182 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:10.375802914Z 1798051030: Client healthcheck [::1:59182] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:20.424395202Z 1798051040: New connection from ::1:55854 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:20.424666854Z 1798051040: New client connected from ::1:55854 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:20.467442920Z 1798051040: Client healthcheck [::1:55854] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:30.513212982Z 1798051050: New connection from ::1:35822 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:30.513574739Z 1798051050: New client connected from ::1:35822 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:30.555487981Z 1798051050: Client healthcheck [::1:35822] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:40.003674508Z 1798051060: New connection from ::1:44246 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:40.003960716Z 1798051060: New client connected from ::1:44246 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:40.045005875Z 1798051060: Client healthcheck [::1:44246] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:37:50.101960920Z 1798051070: New connection from ::1:51698 on port 1883.
+mosquitto-1  | 2026-12-23T18:37:50.102653110Z 1798051070: New client connected from ::1:51698 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:37:50.149141171Z 1798051070: Client healthcheck [::1:51698] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:00.202268388Z 1798051080: New connection from ::1:37612 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:00.202585096Z 1798051080: New client connected from ::1:37612 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:00.244943151Z 1798051080: Client healthcheck [::1:37612] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:09.655678069Z 1798051089: New connection from ::1:42360 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:09.656100174Z 1798051089: New client connected from ::1:42360 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:09.700622568Z 1798051089: Client healthcheck [::1:42360] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:19.756232291Z 1798051099: New connection from ::1:39596 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:19.756773189Z 1798051099: New client connected from ::1:39596 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:19.800527808Z 1798051099: Client healthcheck [::1:39596] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:29.849845986Z 1798051109: New connection from ::1:36582 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:29.850037026Z 1798051109: New client connected from ::1:36582 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:29.892601244Z 1798051109: Client healthcheck [::1:36582] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:39.370910629Z 1798051119: New connection from ::1:48548 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:39.371302411Z 1798051119: New client connected from ::1:48548 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:39.412940655Z 1798051119: Client healthcheck [::1:48548] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:49.498680986Z 1798051129: New connection from ::1:43032 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:49.498728693Z 1798051129: New client connected from ::1:43032 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:49.532875990Z 1798051129: Client healthcheck [::1:43032] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:38:59.587073371Z 1798051139: New connection from ::1:47774 on port 1883.
+mosquitto-1  | 2026-12-23T18:38:59.587272312Z 1798051139: New client connected from ::1:47774 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:38:59.629084331Z 1798051139: Client healthcheck [::1:47774] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:09.116606530Z 1798051149: New connection from ::1:52076 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:09.117068283Z 1798051149: New client connected from ::1:52076 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:09.159277829Z 1798051149: Client healthcheck [::1:52076] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:19.215368495Z 1798051159: New connection from ::1:38714 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:19.215786140Z 1798051159: New client connected from ::1:38714 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:19.259350105Z 1798051159: Client healthcheck [::1:38714] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:29.311337319Z 1798051169: New connection from ::1:37316 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:29.311714425Z 1798051169: New client connected from ::1:37316 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:29.359271534Z 1798051169: Client healthcheck [::1:37316] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:38.819421642Z 1798051178: New connection from ::1:37098 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:38.819876167Z 1798051178: New client connected from ::1:37098 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:38.862201490Z 1798051178: Client healthcheck [::1:37098] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:48.910019490Z 1798051188: New connection from ::1:58430 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:48.910407401Z 1798051188: New client connected from ::1:58430 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:48.954297794Z 1798051188: Client healthcheck [::1:58430] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:39:59.002888890Z 1798051199: New connection from ::1:49198 on port 1883.
+mosquitto-1  | 2026-12-23T18:39:59.003138262Z 1798051199: New client connected from ::1:49198 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:39:59.046437571Z 1798051199: Client healthcheck [::1:49198] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:08.511158681Z 1798051208: New connection from ::1:51942 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:08.511442250Z 1798051208: New client connected from ::1:51942 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:08.554499068Z 1798051208: Client healthcheck [::1:51942] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:18.605646573Z 1798051218: New connection from ::1:53654 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:18.606034393Z 1798051218: New client connected from ::1:53654 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:18.650661761Z 1798051218: Client healthcheck [::1:53654] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:28.712548068Z 1798051228: New connection from ::1:40272 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:28.712999927Z 1798051228: New client connected from ::1:40272 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:28.754490984Z 1798051228: Client healthcheck [::1:40272] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:38.805233183Z 1798051238: New connection from ::1:39666 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:38.805560623Z 1798051238: New client connected from ::1:39666 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:38.846416643Z 1798051238: Client healthcheck [::1:39666] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:48.310615730Z 1798051248: New connection from ::1:33766 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:48.310992987Z 1798051248: New client connected from ::1:33766 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:48.354199633Z 1798051248: Client healthcheck [::1:33766] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:40:58.404674510Z 1798051258: New connection from ::1:51526 on port 1883.
+mosquitto-1  | 2026-12-23T18:40:58.404960731Z 1798051258: New client connected from ::1:51526 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:40:58.446355008Z 1798051258: Client healthcheck [::1:51526] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:08.495933575Z 1798051268: New connection from ::1:59280 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:08.496223369Z 1798051268: New client connected from ::1:59280 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:08.538301892Z 1798051268: Client healthcheck [::1:59280] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:18.001486408Z 1798051278: New connection from ::1:35704 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:18.002015324Z 1798051278: New client connected from ::1:35704 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:18.045601278Z 1798051278: Client healthcheck [::1:35704] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:28.104503289Z 1798051288: New connection from ::1:60862 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:28.104757489Z 1798051288: New client connected from ::1:60862 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:28.145710636Z 1798051288: Client healthcheck [::1:60862] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:38.206723779Z 1798051298: New connection from ::1:54054 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:38.207130681Z 1798051298: New client connected from ::1:54054 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:38.249821937Z 1798051298: Client healthcheck [::1:54054] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:47.669241036Z 1798051307: New connection from ::1:45258 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:47.669741996Z 1798051307: New client connected from ::1:45258 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:47.711981128Z 1798051307: Client healthcheck [::1:45258] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:41:57.759763133Z 1798051317: New connection from ::1:38474 on port 1883.
+mosquitto-1  | 2026-12-23T18:41:57.760115292Z 1798051317: New client connected from ::1:38474 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:41:57.804201077Z 1798051317: Client healthcheck [::1:38474] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:07.858642922Z 1798051327: New connection from ::1:59988 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:07.859053272Z 1798051327: New client connected from ::1:59988 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:07.900186160Z 1798051327: Client healthcheck [::1:59988] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:17.318370680Z 1798051337: New connection from ::1:59012 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:17.318637201Z 1798051337: New client connected from ::1:59012 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:17.362023786Z 1798051337: Client healthcheck [::1:59012] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:27.421151684Z 1798051347: New connection from ::1:57566 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:27.421584159Z 1798051347: New client connected from ::1:57566 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:27.466067935Z 1798051347: Client healthcheck [::1:57566] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:37.513071153Z 1798051357: New connection from ::1:33428 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:37.513396352Z 1798051357: New client connected from ::1:33428 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:37.562091532Z 1798051357: Client healthcheck [::1:33428] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:46.991333428Z 1798051366: New connection from ::1:52142 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:46.991760989Z 1798051366: New client connected from ::1:52142 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:47.033920473Z 1798051367: Client healthcheck [::1:52142] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:42:57.081721032Z 1798051377: New connection from ::1:54980 on port 1883.
+mosquitto-1  | 2026-12-23T18:42:57.082086964Z 1798051377: New client connected from ::1:54980 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:42:57.125689822Z 1798051377: Client healthcheck [::1:54980] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:07.176541761Z 1798051387: New connection from ::1:58920 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:07.176909987Z 1798051387: New client connected from ::1:58920 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:07.218018066Z 1798051387: Client healthcheck [::1:58920] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:17.271706709Z 1798051397: New connection from ::1:48884 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:17.271984233Z 1798051397: New client connected from ::1:48884 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:17.313738017Z 1798051397: Client healthcheck [::1:48884] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:26.648007353Z 1798051406: New connection from ::1:46656 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:26.648440104Z 1798051406: New client connected from ::1:46656 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:26.689892977Z 1798051406: Client healthcheck [::1:46656] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:36.738242458Z 1798051416: New connection from ::1:45110 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:36.738605451Z 1798051416: New client connected from ::1:45110 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:36.781690534Z 1798051416: Client healthcheck [::1:45110] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:46.832026872Z 1798051426: New connection from ::1:56266 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:46.832426564Z 1798051426: New client connected from ::1:56266 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:46.873784312Z 1798051426: Client healthcheck [::1:56266] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:43:56.241133757Z 1798051436: New connection from ::1:51640 on port 1883.
+mosquitto-1  | 2026-12-23T18:43:56.241609861Z 1798051436: New client connected from ::1:51640 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:43:56.285191483Z 1798051436: Client healthcheck [::1:51640] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:06.338925114Z 1798051446: New connection from ::1:38218 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:06.339191042Z 1798051446: New client connected from ::1:38218 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:06.381203318Z 1798051446: Client healthcheck [::1:38218] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:16.433961718Z 1798051456: New connection from ::1:55302 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:16.434444535Z 1798051456: New client connected from ::1:55302 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:16.477672698Z 1798051456: Client healthcheck [::1:55302] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:25.905318574Z 1798051465: New connection from ::1:55150 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:25.905850087Z 1798051465: New client connected from ::1:55150 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:25.946673087Z 1798051465: Client healthcheck [::1:55150] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:35.997240052Z 1798051475: New connection from ::1:58564 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:35.997696545Z 1798051475: New client connected from ::1:58564 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:36.038617070Z 1798051476: Client healthcheck [::1:58564] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:46.090708045Z 1798051486: New connection from ::1:58340 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:46.091003820Z 1798051486: New client connected from ::1:58340 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:46.134546007Z 1798051486: Client healthcheck [::1:58340] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:44:55.460296855Z 1798051495: New connection from ::1:44060 on port 1883.
+mosquitto-1  | 2026-12-23T18:44:55.460754320Z 1798051495: New client connected from ::1:44060 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:44:55.503040840Z 1798051495: Client healthcheck [::1:44060] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:05.552835448Z 1798051505: New connection from ::1:51260 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:05.553349110Z 1798051505: New client connected from ::1:51260 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:05.594922837Z 1798051505: Client healthcheck [::1:51260] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:15.655410025Z 1798051515: New connection from ::1:52592 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:15.655968174Z 1798051515: New client connected from ::1:52592 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:15.699099472Z 1798051515: Client healthcheck [::1:52592] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:25.213551832Z 1798051525: New connection from ::1:57404 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:25.213808656Z 1798051525: New client connected from ::1:57404 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:25.255327530Z 1798051525: Client healthcheck [::1:57404] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:35.305536374Z 1798051535: New connection from ::1:36762 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:35.305806493Z 1798051535: New client connected from ::1:36762 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:35.347311159Z 1798051535: Client healthcheck [::1:36762] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:45.412312459Z 1798051545: New connection from ::1:49684 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:45.412835851Z 1798051545: New client connected from ::1:49684 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:45.459275594Z 1798051545: Client healthcheck [::1:49684] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:52.043261878Z 1798051552: Client echotwin-backend [172.18.0.4:52789] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:45:55.530315429Z 1798051555: New connection from ::1:60698 on port 1883.
+mosquitto-1  | 2026-12-23T18:45:55.531028138Z 1798051555: New client connected from ::1:60698 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:45:55.576903651Z 1798051555: Client healthcheck [::1:60698] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:04.990533814Z 1798051564: New connection from ::1:47364 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:04.990774302Z 1798051564: New client connected from ::1:47364 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:05.033242530Z 1798051565: Client healthcheck [::1:47364] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:15.085291547Z 1798051575: New connection from ::1:55808 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:15.085670921Z 1798051575: New client connected from ::1:55808 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:15.133163806Z 1798051575: Client healthcheck [::1:55808] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:25.184897845Z 1798051585: New connection from ::1:44768 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:25.185304647Z 1798051585: New client connected from ::1:44768 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:25.229276087Z 1798051585: Client healthcheck [::1:44768] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:34.641642219Z 1798051594: New connection from ::1:47460 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:34.641923892Z 1798051594: New client connected from ::1:47460 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:34.683637865Z 1798051594: Client healthcheck [::1:47460] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:44.744600624Z 1798051604: New connection from ::1:40300 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:44.744951615Z 1798051604: New client connected from ::1:40300 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:44.787506611Z 1798051604: Client healthcheck [::1:40300] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:46:54.841937187Z 1798051614: New connection from ::1:36724 on port 1883.
+mosquitto-1  | 2026-12-23T18:46:54.842521952Z 1798051614: New client connected from ::1:36724 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:46:54.883700162Z 1798051614: Client healthcheck [::1:36724] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:04.253042110Z 1798051624: New connection from ::1:58722 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:04.253442329Z 1798051624: New client connected from ::1:58722 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:04.301655822Z 1798051624: Client healthcheck [::1:58722] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:11.368517386Z 1798051631: New connection from 172.18.0.4:57929 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:11.368578477Z 1798051631: New client connected from 172.18.0.4:57929 as echotwin-backend (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:14.361235833Z 1798051634: New connection from ::1:34746 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:14.361555147Z 1798051634: New client connected from ::1:34746 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:14.409594231Z 1798051634: Client healthcheck [::1:34746] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:24.462730407Z 1798051644: New connection from ::1:58520 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:24.463104716Z 1798051644: New client connected from ::1:58520 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:24.505400999Z 1798051644: Client healthcheck [::1:58520] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:33.801893428Z 1798051653: New connection from ::1:52694 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:33.802381677Z 1798051653: New client connected from ::1:52694 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:33.847412903Z 1798051653: Client healthcheck [::1:52694] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:43.897363782Z 1798051663: New connection from ::1:53280 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:43.897623247Z 1798051663: New client connected from ::1:53280 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:43.939438328Z 1798051663: Client healthcheck [::1:53280] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:47:54.005212093Z 1798051674: New connection from ::1:58324 on port 1883.
+mosquitto-1  | 2026-12-23T18:47:54.005568966Z 1798051674: New client connected from ::1:58324 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:47:54.047553348Z 1798051674: Client healthcheck [::1:58324] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:48:03.454937129Z 1798051683: New connection from ::1:53022 on port 1883.
+mosquitto-1  | 2026-12-23T18:48:03.455352582Z 1798051683: New client connected from ::1:53022 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:48:03.496895290Z 1798051683: Client healthcheck [::1:53022] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:48:13.547901052Z 1798051693: New connection from ::1:55346 on port 1883.
+mosquitto-1  | 2026-12-23T18:48:13.548239406Z 1798051693: New client connected from ::1:55346 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:48:13.593275154Z 1798051693: Client healthcheck [::1:55346] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:48:23.645028319Z 1798051703: New connection from ::1:50858 on port 1883.
+mosquitto-1  | 2026-12-23T18:48:23.645360079Z 1798051703: New client connected from ::1:50858 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:48:23.689601224Z 1798051703: Client healthcheck [::1:50858] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:48:27.543241055Z 1798051707: Client auto-5AC4638A-6334-99CD-EA57-910CA58C72CF [172.18.0.1:38162] disconnected: connection closed by client.
+mosquitto-1  | 2026-12-23T18:48:33.737903834Z 1798051713: New connection from ::1:34456 on port 1883.
+mosquitto-1  | 2026-12-23T18:48:33.738292683Z 1798051713: New client connected from ::1:34456 as healthcheck (p4, c1, k60).
+mosquitto-1  | 2026-12-23T18:48:33.781378751Z 1798051713: Client healthcheck [::1:34456] disconnected: connection closed by client.

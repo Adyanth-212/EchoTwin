@@ -1,0 +1,53 @@
+{
+  "source_commit": "e378170fca39d03f8cd0dbdf384a6cabb87bb8ee",
+  "source_tag": "baseline-v1-windows-issue18",
+  "input": "simulated values, existing mock publisher, QoS 0",
+  "publish_attempts_total": 688,
+  "stored_rows_in_run_interval": 120,
+  "exported_rows_all_runs": 1504,
+  "publisher_start_utc": "2026-12-23T19:04:12.251133+00:00",
+  "publisher_end_utc": "2026-12-23T19:11:17.443452+00:00",
+  "stop_requested_utc": "2026-12-23T19:05:26.500727+00:00",
+  "start_requested_utc": "2026-12-23T19:09:03.091139+00:00",
+  "database_ready_utc": "2026-12-23T19:09:03.463067+00:00",
+  "seconds_between_stop_and_start_commands": 216.590412,
+  "mqtt_thread_crash_utc": "2026-12-23T19:05:34.992878+00:00",
+  "observed_seconds_after_database_ready": 133.980385,
+  "health_200_count_after_mqtt_thread_crash": 36,
+  "phases": {
+    "before_stop_command": {
+      "publish_attempts": 120,
+      "matched_stored": 120,
+      "unmatched": 0
+    },
+    "stop_command_to_database_ready": {
+      "publish_attempts": 352,
+      "matched_stored": 0,
+      "unmatched": 352
+    },
+    "after_database_ready": {
+      "publish_attempts": 216,
+      "matched_stored": 0,
+      "unmatched": 216
+    }
+  },
+  "duplicate_stored_keys": 0,
+  "matched_total": 120,
+  "unmatched_total": 568,
+  "first_unmatched_utc": "2026-12-23T19:05:27.290750+00:00",
+  "last_stored_utc": "2026-12-23T19:05:22.289777+00:00",
+  "fastapi_memory": {
+    "baseline_mib": 128.8,
+    "outage_min_mib": 125.3,
+    "outage_max_mib": 129.2,
+    "last_outage_sample_mib": 128.6,
+    "outage_samples": 18,
+    "metric": "Docker stats container memory usage"
+  },
+  "limitations": [
+    "Publisher lines record publish attempts without broker delivery confirmation.",
+    "The full CSV includes earlier tests. Counts here use this publisher run interval and exact payload matches.",
+    "Recovery observations end with the final publish attempt. Memory was sampled during the outage.",
+    "This is one local Windows run with simulated sensor input."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "source_commit": "e378170fca39d03f8cd0dbdf384a6cabb87bb8ee",
+  "source_tag": "baseline-v1-windows-issue18",
+  "input": "fixture-based simulated ESP32 Serial input over local TCP, baseline bridge, MQTT publisher QoS 1 and subscriber QoS 0",
+  "phases": {
+    "before_restart_connected": {
+      "captured_records": 13,
+      "mapped_sensor_readings": 104,
+      "queued_readings": 104,
+      "matched_stored": 104,
+      "unmatched": 0
+    },
+    "before_restart_offline": {
+      "captured_records": 67,
+      "mapped_sensor_readings": 536,
+      "queued_readings": 0,
+      "matched_stored": 0,
+      "unmatched": 536
+    },
+    "after_restart_connected": {
+      "captured_records": 164,
+      "mapped_sensor_readings": 1312,
+      "queued_readings": 1312,
+      "matched_stored": 1312,
+      "unmatched": 0
+    },
+    "after_restart_offline": {
+      "captured_records": 28,
+      "mapped_sensor_readings": 224,
+      "queued_readings": 0,
+      "matched_stored": 0,
+      "unmatched": 224
+    }
+  },
+  "captures": [
+    {
+      "label": "before_restart",
+      "jsonl_file": "captures\\20261223T192703Z_before_restart.jsonl",
+      "csv_file": "captures\\20261223T192703Z_before_restart.csv",
+      "jsonl_records": 80,
+      "csv_records": 80,
+      "first_sample_id": 9,
+      "last_sample_id": 88,
+      "jsonl_sha256_after_experiment": "2ebbec6cf43abb8d3060888fa567ff7c57545991bf5121118bb51073159c9f85"
+    },
+    {
+      "label": "after_restart",
+      "jsonl_file": "captures\\20261223T192830Z_after_restart.jsonl",
+      "csv_file": "captures\\20261223T192830Z_after_restart.csv",
+      "jsonl_records": 192,
+      "csv_records": 192,
+      "first_sample_id": 97,
+      "last_sample_id": 288,
+      "jsonl_sha256_after_experiment": "af9d196ed8faac773646774028e35bc8d9b9acdb672374c505826f372f92e81d"
+    }
+  ],
+  "limitations": [
+    "Physical ESP32, USB serial, baud timing and power-loss durability were not exercised.",
+    "Original captures remain readable after bridge restart. Before/after hashes were not recorded.",
+    "Queued readings and broker acknowledgements do not establish database commit.",
+    "CSV contains earlier runs. Comparisons use exact node, sensor, value and capture host timestamp."
+  ],
+  "total_captured_records": 272,
+  "total_mapped_sensor_readings": 2176,
+  "total_matched_stored": 1416,
+  "total_unmatched": 760,
+  "offline_mapped_readings": 760,
+  "offline_matched_stored": 0,
+  "duplicate_stored_keys_for_captured_readings": 0,
+  "gap_between_bridge_processes_samples": 8,
+  "event_log": [
+    "Broker stop: 2026-12-23T19:27:16.2213030Z",
+    "Broker start: 2026-12-23T19:28:49.9904227Z"
+  ]
+}

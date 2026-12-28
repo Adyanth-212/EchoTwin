@@ -1,0 +1,3410 @@
+[
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 27.95,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 32.89,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 686.63,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 197.71,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.65,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.99,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.64,
+    "timestamp": "2026-12-23T19:05:27.290750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:27.292085+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.51,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.07,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 602.41,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 75.81,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.16,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 27.38,
+    "timestamp": "2026-12-23T19:05:32.292533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.08,
+    "timestamp": "2026-12-23T19:05:32.294054+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:32.294054+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.85,
+    "timestamp": "2026-12-23T19:05:37.294623+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 37.95,
+    "timestamp": "2026-12-23T19:05:37.294623+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 416.84,
+    "timestamp": "2026-12-23T19:05:37.294623+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 33.64,
+    "timestamp": "2026-12-23T19:05:37.294623+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.32,
+    "timestamp": "2026-12-23T19:05:37.295634+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.75,
+    "timestamp": "2026-12-23T19:05:37.295634+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.99,
+    "timestamp": "2026-12-23T19:05:37.295634+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:37.296631+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.73,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 56.1,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 768.92,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 78.47,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.07,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.79,
+    "timestamp": "2026-12-23T19:05:42.296899+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.27,
+    "timestamp": "2026-12-23T19:05:42.298393+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:42.298393+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.87,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 57.1,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 448.78,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 196.31,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.97,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 28.45,
+    "timestamp": "2026-12-23T19:05:47.299317+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.34,
+    "timestamp": "2026-12-23T19:05:47.300328+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:47.300328+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.52,
+    "timestamp": "2026-12-23T19:05:52.301151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 51.75,
+    "timestamp": "2026-12-23T19:05:52.301151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 685.67,
+    "timestamp": "2026-12-23T19:05:52.301151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 74.53,
+    "timestamp": "2026-12-23T19:05:52.301151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.87,
+    "timestamp": "2026-12-23T19:05:52.302167+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.24,
+    "timestamp": "2026-12-23T19:05:52.302167+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.88,
+    "timestamp": "2026-12-23T19:05:52.302167+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:52.302167+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.45,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 55.62,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 557.93,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 35.55,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.04,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.35,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.33,
+    "timestamp": "2026-12-23T19:05:57.303593+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:05:57.304604+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 27.77,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 57.3,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 418.96,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 83.45,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.96,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 27.89,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.96,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:02.305102+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.71,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 55.47,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 746.95,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 177.68,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.93,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.88,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.36,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:07.306409+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.38,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 40.51,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 694.34,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 116.96,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.49,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 22.7,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.41,
+    "timestamp": "2026-12-23T19:06:12.308617+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:12.309628+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.85,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 41.63,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 738.7,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 180.79,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.46,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.25,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.12,
+    "timestamp": "2026-12-23T19:06:17.310716+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:17.311726+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.08,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 40.21,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 435.54,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 67.98,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.52,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.9,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.45,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:22.312439+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.52,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 58.58,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 757.81,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 112.57,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.73,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.37,
+    "timestamp": "2026-12-23T19:06:27.313555+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.31,
+    "timestamp": "2026-12-23T19:06:27.314564+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:27.314564+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.01,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 44.35,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 402.99,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 1.5,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.17,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.49,
+    "timestamp": "2026-12-23T19:06:32.314934+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.83,
+    "timestamp": "2026-12-23T19:06:32.315942+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:32.315942+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.7,
+    "timestamp": "2026-12-23T19:06:37.316983+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 44.23,
+    "timestamp": "2026-12-23T19:06:37.316983+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 642.57,
+    "timestamp": "2026-12-23T19:06:37.316983+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 105.41,
+    "timestamp": "2026-12-23T19:06:37.317828+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.64,
+    "timestamp": "2026-12-23T19:06:37.318479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.77,
+    "timestamp": "2026-12-23T19:06:37.318479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.82,
+    "timestamp": "2026-12-23T19:06:37.318479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:37.318988+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.55,
+    "timestamp": "2026-12-23T19:06:42.320087+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 59.65,
+    "timestamp": "2026-12-23T19:06:42.320087+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 625.78,
+    "timestamp": "2026-12-23T19:06:42.320087+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 101.81,
+    "timestamp": "2026-12-23T19:06:42.320087+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.35,
+    "timestamp": "2026-12-23T19:06:42.320087+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.15,
+    "timestamp": "2026-12-23T19:06:42.321095+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.54,
+    "timestamp": "2026-12-23T19:06:42.321095+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:42.321095+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 27.53,
+    "timestamp": "2026-12-23T19:06:47.322195+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 33.25,
+    "timestamp": "2026-12-23T19:06:47.322195+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 469.78,
+    "timestamp": "2026-12-23T19:06:47.322195+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 54.88,
+    "timestamp": "2026-12-23T19:06:47.322195+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.01,
+    "timestamp": "2026-12-23T19:06:47.322195+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.43,
+    "timestamp": "2026-12-23T19:06:47.323204+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.9,
+    "timestamp": "2026-12-23T19:06:47.323204+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:47.323204+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.52,
+    "timestamp": "2026-12-23T19:06:52.323876+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.82,
+    "timestamp": "2026-12-23T19:06:52.323876+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 601.47,
+    "timestamp": "2026-12-23T19:06:52.324384+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 133.59,
+    "timestamp": "2026-12-23T19:06:52.324384+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.8,
+    "timestamp": "2026-12-23T19:06:52.324384+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.63,
+    "timestamp": "2026-12-23T19:06:52.324384+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.93,
+    "timestamp": "2026-12-23T19:06:52.324384+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:52.325392+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.07,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 54.53,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 587.64,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 31.35,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.49,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.43,
+    "timestamp": "2026-12-23T19:06:57.326123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.78,
+    "timestamp": "2026-12-23T19:06:57.327744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:06:57.327744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.96,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 50.09,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 540.89,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 27.2,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.18,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.99,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.61,
+    "timestamp": "2026-12-23T19:07:02.328199+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:02.329715+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.23,
+    "timestamp": "2026-12-23T19:07:07.329973+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 55.47,
+    "timestamp": "2026-12-23T19:07:07.329973+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 781.21,
+    "timestamp": "2026-12-23T19:07:07.330479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 119.67,
+    "timestamp": "2026-12-23T19:07:07.330479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.76,
+    "timestamp": "2026-12-23T19:07:07.330479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.95,
+    "timestamp": "2026-12-23T19:07:07.330479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.45,
+    "timestamp": "2026-12-23T19:07:07.330479+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:07.331486+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.81,
+    "timestamp": "2026-12-23T19:07:12.332121+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.82,
+    "timestamp": "2026-12-23T19:07:12.332121+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 607.16,
+    "timestamp": "2026-12-23T19:07:12.332121+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 87.39,
+    "timestamp": "2026-12-23T19:07:12.332121+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.96,
+    "timestamp": "2026-12-23T19:07:12.332121+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.26,
+    "timestamp": "2026-12-23T19:07:12.333138+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.2,
+    "timestamp": "2026-12-23T19:07:12.333138+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:12.333138+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.27,
+    "timestamp": "2026-12-23T19:07:17.334274+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 48.99,
+    "timestamp": "2026-12-23T19:07:17.334274+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 771.19,
+    "timestamp": "2026-12-23T19:07:17.334274+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 139.37,
+    "timestamp": "2026-12-23T19:07:17.334274+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.19,
+    "timestamp": "2026-12-23T19:07:17.334274+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.09,
+    "timestamp": "2026-12-23T19:07:17.335282+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.41,
+    "timestamp": "2026-12-23T19:07:17.335282+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:17.335282+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.92,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 56.38,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 408.2,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 160.52,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.31,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.49,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.18,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:22.336364+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.66,
+    "timestamp": "2026-12-23T19:07:27.338463+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 34.5,
+    "timestamp": "2026-12-23T19:07:27.338463+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 636.17,
+    "timestamp": "2026-12-23T19:07:27.338463+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 33.27,
+    "timestamp": "2026-12-23T19:07:27.338463+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.58,
+    "timestamp": "2026-12-23T19:07:27.338463+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.55,
+    "timestamp": "2026-12-23T19:07:27.339473+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.19,
+    "timestamp": "2026-12-23T19:07:27.339473+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:27.339473+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.76,
+    "timestamp": "2026-12-23T19:07:32.340145+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.03,
+    "timestamp": "2026-12-23T19:07:32.340145+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 556.65,
+    "timestamp": "2026-12-23T19:07:32.340145+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 103.03,
+    "timestamp": "2026-12-23T19:07:32.340145+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.74,
+    "timestamp": "2026-12-23T19:07:32.340145+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.3,
+    "timestamp": "2026-12-23T19:07:32.341151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.67,
+    "timestamp": "2026-12-23T19:07:32.341151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:32.341151+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.57,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 45.87,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 746.58,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 164.77,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.97,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.43,
+    "timestamp": "2026-12-23T19:07:37.341989+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.18,
+    "timestamp": "2026-12-23T19:07:37.343352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:37.343352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.95,
+    "timestamp": "2026-12-23T19:07:42.344123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 32.56,
+    "timestamp": "2026-12-23T19:07:42.344123+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 722.02,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 19.65,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.98,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.7,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.71,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:42.344659+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.54,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 30.5,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 756.46,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 5.91,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.24,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.83,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.08,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:47.346179+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.43,
+    "timestamp": "2026-12-23T19:07:52.347568+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 52.19,
+    "timestamp": "2026-12-23T19:07:52.347568+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 714.86,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 161.69,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.08,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.89,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.32,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:52.348105+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.99,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 30.82,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 474.86,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 195.45,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.57,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.5,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.45,
+    "timestamp": "2026-12-23T19:07:57.349422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:07:57.350428+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.54,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 31.54,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 541.05,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 45.59,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.66,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.51,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.16,
+    "timestamp": "2026-12-23T19:08:02.350825+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:02.352251+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.05,
+    "timestamp": "2026-12-23T19:08:07.353177+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 50.32,
+    "timestamp": "2026-12-23T19:08:07.353177+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 662.41,
+    "timestamp": "2026-12-23T19:08:07.353177+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 58.11,
+    "timestamp": "2026-12-23T19:08:07.353177+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.12,
+    "timestamp": "2026-12-23T19:08:07.353177+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.65,
+    "timestamp": "2026-12-23T19:08:07.354186+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.14,
+    "timestamp": "2026-12-23T19:08:07.354186+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:07.354186+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.21,
+    "timestamp": "2026-12-23T19:08:12.354996+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.18,
+    "timestamp": "2026-12-23T19:08:12.354996+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 455.79,
+    "timestamp": "2026-12-23T19:08:12.354996+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 26.09,
+    "timestamp": "2026-12-23T19:08:12.354996+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.56,
+    "timestamp": "2026-12-23T19:08:12.354996+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.76,
+    "timestamp": "2026-12-23T19:08:12.356008+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.84,
+    "timestamp": "2026-12-23T19:08:12.356008+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:12.356008+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.67,
+    "timestamp": "2026-12-23T19:08:17.356769+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.58,
+    "timestamp": "2026-12-23T19:08:17.356769+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 746.83,
+    "timestamp": "2026-12-23T19:08:17.357448+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 116.27,
+    "timestamp": "2026-12-23T19:08:17.357448+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.06,
+    "timestamp": "2026-12-23T19:08:17.357448+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.8,
+    "timestamp": "2026-12-23T19:08:17.357448+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.16,
+    "timestamp": "2026-12-23T19:08:17.357975+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:17.357975+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.58,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 38.54,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 519.47,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 108.45,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.98,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.17,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.15,
+    "timestamp": "2026-12-23T19:08:22.358408+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:22.359416+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.55,
+    "timestamp": "2026-12-23T19:08:27.359737+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 32.1,
+    "timestamp": "2026-12-23T19:08:27.359737+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 523.98,
+    "timestamp": "2026-12-23T19:08:27.359737+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 87.54,
+    "timestamp": "2026-12-23T19:08:27.360744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.02,
+    "timestamp": "2026-12-23T19:08:27.360744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.38,
+    "timestamp": "2026-12-23T19:08:27.360744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.07,
+    "timestamp": "2026-12-23T19:08:27.361744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:27.361744+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.29,
+    "timestamp": "2026-12-23T19:08:32.363090+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 48.25,
+    "timestamp": "2026-12-23T19:08:32.363090+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 641.47,
+    "timestamp": "2026-12-23T19:08:32.363090+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 29.14,
+    "timestamp": "2026-12-23T19:08:32.363090+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.49,
+    "timestamp": "2026-12-23T19:08:32.363090+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.92,
+    "timestamp": "2026-12-23T19:08:32.364096+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.68,
+    "timestamp": "2026-12-23T19:08:32.364096+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:32.364096+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.75,
+    "timestamp": "2026-12-23T19:08:37.364987+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 55.22,
+    "timestamp": "2026-12-23T19:08:37.364987+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 736.57,
+    "timestamp": "2026-12-23T19:08:37.364987+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 83.65,
+    "timestamp": "2026-12-23T19:08:37.365494+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.4,
+    "timestamp": "2026-12-23T19:08:37.365494+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 28.47,
+    "timestamp": "2026-12-23T19:08:37.365494+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 2.0,
+    "timestamp": "2026-12-23T19:08:37.365494+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:37.365494+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.82,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 30.87,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 516.29,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 18.57,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.54,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.63,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.43,
+    "timestamp": "2026-12-23T19:08:42.366619+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:42.367639+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 27.96,
+    "timestamp": "2026-12-23T19:08:47.367863+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 34.65,
+    "timestamp": "2026-12-23T19:08:47.368459+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 769.97,
+    "timestamp": "2026-12-23T19:08:47.368459+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 109.14,
+    "timestamp": "2026-12-23T19:08:47.369468+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.34,
+    "timestamp": "2026-12-23T19:08:47.369468+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.23,
+    "timestamp": "2026-12-23T19:08:47.369468+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.68,
+    "timestamp": "2026-12-23T19:08:47.369468+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:47.369468+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.72,
+    "timestamp": "2026-12-23T19:08:52.370927+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 46.03,
+    "timestamp": "2026-12-23T19:08:52.370927+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 467.8,
+    "timestamp": "2026-12-23T19:08:52.370927+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 107.03,
+    "timestamp": "2026-12-23T19:08:52.371961+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.93,
+    "timestamp": "2026-12-23T19:08:52.371961+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.95,
+    "timestamp": "2026-12-23T19:08:52.371961+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.69,
+    "timestamp": "2026-12-23T19:08:52.371961+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:52.371961+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.93,
+    "timestamp": "2026-12-23T19:08:57.373197+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 41.1,
+    "timestamp": "2026-12-23T19:08:57.373197+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 405.58,
+    "timestamp": "2026-12-23T19:08:57.373197+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 151.85,
+    "timestamp": "2026-12-23T19:08:57.373197+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.7,
+    "timestamp": "2026-12-23T19:08:57.374337+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.75,
+    "timestamp": "2026-12-23T19:08:57.374337+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.94,
+    "timestamp": "2026-12-23T19:08:57.374337+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:08:57.374337+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.41,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 50.5,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 726.88,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 77.76,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.78,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.31,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.16,
+    "timestamp": "2026-12-23T19:09:02.375254+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 1,
+    "timestamp": "2026-12-23T19:09:02.376263+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.81,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 39.81,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 437.99,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 146.09,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.18,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.79,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.22,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:07.377047+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.69,
+    "timestamp": "2026-12-23T19:09:12.378532+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 34.33,
+    "timestamp": "2026-12-23T19:09:12.378532+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 514.48,
+    "timestamp": "2026-12-23T19:09:12.378532+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 15.33,
+    "timestamp": "2026-12-23T19:09:12.378532+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.54,
+    "timestamp": "2026-12-23T19:09:12.378532+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 27.74,
+    "timestamp": "2026-12-23T19:09:12.379542+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.13,
+    "timestamp": "2026-12-23T19:09:12.379542+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:12.379542+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.35,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 46.09,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 734.42,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 2.22,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.75,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.49,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.2,
+    "timestamp": "2026-12-23T19:09:17.380745+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:17.381753+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.4,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 49.58,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 619.59,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 132.59,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.37,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.45,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.24,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:22.382433+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.61,
+    "timestamp": "2026-12-23T19:09:27.384028+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 33.31,
+    "timestamp": "2026-12-23T19:09:27.384028+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 518.23,
+    "timestamp": "2026-12-23T19:09:27.384028+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 89.56,
+    "timestamp": "2026-12-23T19:09:27.384028+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.02,
+    "timestamp": "2026-12-23T19:09:27.384028+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 28.91,
+    "timestamp": "2026-12-23T19:09:27.385273+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.77,
+    "timestamp": "2026-12-23T19:09:27.385273+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:27.385273+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.75,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 55.28,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 551.92,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 3.94,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.14,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 27.98,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.74,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:32.386286+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 21.53,
+    "timestamp": "2026-12-23T19:09:37.387755+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 44.7,
+    "timestamp": "2026-12-23T19:09:37.387755+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 545.24,
+    "timestamp": "2026-12-23T19:09:37.387755+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 137.8,
+    "timestamp": "2026-12-23T19:09:37.387755+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.24,
+    "timestamp": "2026-12-23T19:09:37.387755+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.76,
+    "timestamp": "2026-12-23T19:09:37.388765+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.46,
+    "timestamp": "2026-12-23T19:09:37.388765+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:37.388765+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.07,
+    "timestamp": "2026-12-23T19:09:42.389832+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 36.31,
+    "timestamp": "2026-12-23T19:09:42.389832+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 521.57,
+    "timestamp": "2026-12-23T19:09:42.389832+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 166.82,
+    "timestamp": "2026-12-23T19:09:42.390422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.61,
+    "timestamp": "2026-12-23T19:09:42.390422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.55,
+    "timestamp": "2026-12-23T19:09:42.390422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.15,
+    "timestamp": "2026-12-23T19:09:42.390422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:42.390422+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.21,
+    "timestamp": "2026-12-23T19:09:47.391335+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 31.73,
+    "timestamp": "2026-12-23T19:09:47.391335+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 763.4,
+    "timestamp": "2026-12-23T19:09:47.391887+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 7.44,
+    "timestamp": "2026-12-23T19:09:47.391887+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.39,
+    "timestamp": "2026-12-23T19:09:47.391887+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.69,
+    "timestamp": "2026-12-23T19:09:47.391887+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.11,
+    "timestamp": "2026-12-23T19:09:47.391887+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:47.392890+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.1,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 50.75,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 706.34,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 86.91,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.99,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.7,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.86,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:52.393750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.69,
+    "timestamp": "2026-12-23T19:09:57.395230+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 50.29,
+    "timestamp": "2026-12-23T19:09:57.395230+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 740.6,
+    "timestamp": "2026-12-23T19:09:57.395230+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 140.79,
+    "timestamp": "2026-12-23T19:09:57.396242+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.15,
+    "timestamp": "2026-12-23T19:09:57.396242+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.59,
+    "timestamp": "2026-12-23T19:09:57.396242+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.28,
+    "timestamp": "2026-12-23T19:09:57.396242+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:09:57.396242+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.48,
+    "timestamp": "2026-12-23T19:10:02.397852+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 47.12,
+    "timestamp": "2026-12-23T19:10:02.397852+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 627.01,
+    "timestamp": "2026-12-23T19:10:02.397852+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 128.32,
+    "timestamp": "2026-12-23T19:10:02.397852+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.83,
+    "timestamp": "2026-12-23T19:10:02.398862+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.28,
+    "timestamp": "2026-12-23T19:10:02.398862+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.64,
+    "timestamp": "2026-12-23T19:10:02.398862+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:02.398862+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 24.56,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 47.37,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 651.84,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 3.67,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.08,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 29.39,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.23,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:07.399864+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.57,
+    "timestamp": "2026-12-23T19:10:12.401464+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 47.38,
+    "timestamp": "2026-12-23T19:10:12.402035+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 625.07,
+    "timestamp": "2026-12-23T19:10:12.402035+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 83.0,
+    "timestamp": "2026-12-23T19:10:12.402035+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.45,
+    "timestamp": "2026-12-23T19:10:12.402035+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.52,
+    "timestamp": "2026-12-23T19:10:12.402035+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.94,
+    "timestamp": "2026-12-23T19:10:12.403058+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 1,
+    "timestamp": "2026-12-23T19:10:12.403058+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 27.0,
+    "timestamp": "2026-12-23T19:10:17.415012+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 44.86,
+    "timestamp": "2026-12-23T19:10:17.416019+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 701.12,
+    "timestamp": "2026-12-23T19:10:17.416019+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 56.67,
+    "timestamp": "2026-12-23T19:10:17.416019+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.95,
+    "timestamp": "2026-12-23T19:10:17.416019+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.34,
+    "timestamp": "2026-12-23T19:10:17.416019+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.8,
+    "timestamp": "2026-12-23T19:10:17.417525+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:17.417525+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.89,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 48.03,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 794.71,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 28.18,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.46,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 25.56,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.03,
+    "timestamp": "2026-12-23T19:10:22.418000+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 1,
+    "timestamp": "2026-12-23T19:10:22.419398+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.6,
+    "timestamp": "2026-12-23T19:10:27.420172+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 51.13,
+    "timestamp": "2026-12-23T19:10:27.420172+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 603.1,
+    "timestamp": "2026-12-23T19:10:27.420172+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 56.35,
+    "timestamp": "2026-12-23T19:10:27.421180+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.14,
+    "timestamp": "2026-12-23T19:10:27.421180+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.46,
+    "timestamp": "2026-12-23T19:10:27.421687+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.58,
+    "timestamp": "2026-12-23T19:10:27.421687+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 1,
+    "timestamp": "2026-12-23T19:10:27.421687+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.22,
+    "timestamp": "2026-12-23T19:10:32.422750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 39.61,
+    "timestamp": "2026-12-23T19:10:32.422750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 580.88,
+    "timestamp": "2026-12-23T19:10:32.422750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 41.33,
+    "timestamp": "2026-12-23T19:10:32.422750+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.66,
+    "timestamp": "2026-12-23T19:10:32.424292+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 26.07,
+    "timestamp": "2026-12-23T19:10:32.424292+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.81,
+    "timestamp": "2026-12-23T19:10:32.424292+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:32.424292+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.46,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 58.63,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 460.28,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 18.45,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.18,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 22.55,
+    "timestamp": "2026-12-23T19:10:37.425352+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.37,
+    "timestamp": "2026-12-23T19:10:37.426361+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:37.426361+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.87,
+    "timestamp": "2026-12-23T19:10:42.426781+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 31.94,
+    "timestamp": "2026-12-23T19:10:42.426781+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 759.53,
+    "timestamp": "2026-12-23T19:10:42.426781+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 58.47,
+    "timestamp": "2026-12-23T19:10:42.427799+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.11,
+    "timestamp": "2026-12-23T19:10:42.427799+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.83,
+    "timestamp": "2026-12-23T19:10:42.428310+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.84,
+    "timestamp": "2026-12-23T19:10:42.429320+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:42.429320+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.58,
+    "timestamp": "2026-12-23T19:10:47.430482+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 56.0,
+    "timestamp": "2026-12-23T19:10:47.430482+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 646.53,
+    "timestamp": "2026-12-23T19:10:47.430482+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 150.22,
+    "timestamp": "2026-12-23T19:10:47.430482+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.7,
+    "timestamp": "2026-12-23T19:10:47.430482+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 22.08,
+    "timestamp": "2026-12-23T19:10:47.431491+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.59,
+    "timestamp": "2026-12-23T19:10:47.431491+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:47.431491+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 23.48,
+    "timestamp": "2026-12-23T19:10:52.432576+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 53.68,
+    "timestamp": "2026-12-23T19:10:52.432576+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 691.48,
+    "timestamp": "2026-12-23T19:10:52.432576+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 96.75,
+    "timestamp": "2026-12-23T19:10:52.432576+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.88,
+    "timestamp": "2026-12-23T19:10:52.432576+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 24.81,
+    "timestamp": "2026-12-23T19:10:52.433533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.03,
+    "timestamp": "2026-12-23T19:10:52.433533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:52.433533+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 26.47,
+    "timestamp": "2026-12-23T19:10:57.434779+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 39.77,
+    "timestamp": "2026-12-23T19:10:57.434779+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 640.86,
+    "timestamp": "2026-12-23T19:10:57.434779+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 154.21,
+    "timestamp": "2026-12-23T19:10:57.434779+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.52,
+    "timestamp": "2026-12-23T19:10:57.434779+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 27.97,
+    "timestamp": "2026-12-23T19:10:57.435785+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 1.09,
+    "timestamp": "2026-12-23T19:10:57.435785+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:10:57.435785+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.53,
+    "timestamp": "2026-12-23T19:11:02.436699+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 51.84,
+    "timestamp": "2026-12-23T19:11:02.436699+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 500.71,
+    "timestamp": "2026-12-23T19:11:02.436699+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 110.07,
+    "timestamp": "2026-12-23T19:11:02.436699+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.48,
+    "timestamp": "2026-12-23T19:11:02.436699+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 22.65,
+    "timestamp": "2026-12-23T19:11:02.437706+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.3,
+    "timestamp": "2026-12-23T19:11:02.437706+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:11:02.437706+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 25.92,
+    "timestamp": "2026-12-23T19:11:07.438648+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 30.28,
+    "timestamp": "2026-12-23T19:11:07.438648+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 667.65,
+    "timestamp": "2026-12-23T19:11:07.438648+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 46.85,
+    "timestamp": "2026-12-23T19:11:07.438648+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 1.24,
+    "timestamp": "2026-12-23T19:11:07.438648+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 21.6,
+    "timestamp": "2026-12-23T19:11:07.439658+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.14,
+    "timestamp": "2026-12-23T19:11:07.439658+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:11:07.439658+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 20.91,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 47.72,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 436.74,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 131.65,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.01,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 23.27,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.32,
+    "timestamp": "2026-12-23T19:11:12.440730+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:11:12.441739+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "temperature",
+    "value": 22.41,
+    "timestamp": "2026-12-23T19:11:17.442219+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "humidity",
+    "value": 40.26,
+    "timestamp": "2026-12-23T19:11:17.442219+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "eco2",
+    "value": 559.13,
+    "timestamp": "2026-12-23T19:11:17.442219+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "tvoc",
+    "value": 80.3,
+    "timestamp": "2026-12-23T19:11:17.442219+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "aqi",
+    "value": 2.48,
+    "timestamp": "2026-12-23T19:11:17.442219+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "surface_temp",
+    "value": 20.69,
+    "timestamp": "2026-12-23T19:11:17.443452+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_magnitude",
+    "value": 0.37,
+    "timestamp": "2026-12-23T19:11:17.443452+00:00"
+  },
+  {
+    "node_id": "node_1",
+    "sensor": "vibration_trip",
+    "value": 0,
+    "timestamp": "2026-12-23T19:11:17.443452+00:00"
+  }
+]

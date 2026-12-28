@@ -1,0 +1,46 @@
+{
+  "source_commit": "e378170fca39d03f8cd0dbdf384a6cabb87bb8ee",
+  "source_tag": "baseline-v1-windows-issue18",
+  "input": "simulated sensor values, existing mock publisher, QoS 0",
+  "published_attempts_total": 1504,
+  "exported_rows": 1376,
+  "export_file": "stored-readings-full.csv",
+  "comparison_fields": [
+    "node_id",
+    "sensor",
+    "value",
+    "timestamp"
+  ],
+  "kill_recorded_utc": "2026-12-23T18:45:50.497908+00:00",
+  "restart_command_recorded_utc": "2026-12-23T18:47:06.514214+00:00",
+  "seconds_between_recorded_commands": 76.016306,
+  "phases": {
+    "before_kill": {
+      "publish_attempts": 1256,
+      "matched_stored": 1256,
+      "unmatched": 0
+    },
+    "kill_to_restart_command": {
+      "publish_attempts": 120,
+      "matched_stored": 0,
+      "unmatched": 120
+    },
+    "after_restart_command": {
+      "publish_attempts": 128,
+      "matched_stored": 120,
+      "unmatched": 8
+    }
+  },
+  "duplicate_stored_keys": 0,
+  "limitations": [
+    "Publisher log lines record publish attempts, without broker delivery confirmation.",
+    "The original API export contains the latest 500 rows. This comparison uses the uncapped SQL export.",
+    "Event times record command invocation. Service recovery completes after the restart command.",
+    "Results cover this one local simulated run."
+  ],
+  "unmatched_total": 128,
+  "matched_total": 1376,
+  "first_unmatched_utc": "2026-12-23T18:45:53.652651+00:00",
+  "last_unmatched_utc": "2026-12-23T18:47:08.693947+00:00",
+  "first_matched_after_restart_utc": "2026-12-23T18:47:13.695963+00:00"
+}
