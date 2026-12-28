@@ -1,0 +1,348 @@
+{
+  "v1": {
+    "valid": {
+      "load_generator": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00.123456+00:00",
+        "sample_id": 0,
+        "boot_id": "049615bf"
+      },
+      "reading": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00Z"
+      },
+      "offset": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T15:30:00+05:30"
+      }
+    },
+    "invalid": {
+      "unknown": {
+        "node_id": "node_1",
+        "sensor": "unknown",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00Z"
+      },
+      "wrong_type": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": true,
+        "timestamp": "2026-12-01T10:00:00Z"
+      },
+      "naive": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00"
+      },
+      "extra": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00Z",
+        "room_id": "corridor_a"
+      }
+    }
+  },
+  "v2": {
+    "valid": {
+      "live": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "replay": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "replay",
+            "readings": {
+              "temperature": null,
+              "humidity": 0
+            }
+          }
+        ]
+      },
+      "all_missing": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {}
+          }
+        ]
+      },
+      "multi": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          },
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 43,
+            "device_uptime_ms": 43170,
+            "captured_at": "2026-12-01T10:00:01.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature_backup": 24,
+              "humidity_backup": 50
+            }
+          }
+        ]
+      }
+    },
+    "invalid": {
+      "unknown_sensor": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "pressure": 101
+            }
+          }
+        ]
+      },
+      "wrong_type": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": "24"
+            }
+          }
+        ]
+      },
+      "wrong_unit": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": {
+                "value": 24,
+                "unit": "F"
+              }
+            }
+          }
+        ]
+      },
+      "too_many_sensors": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 1,
+              "humidity": 1,
+              "eco2": 1,
+              "tvoc": 1,
+              "aqi": 1,
+              "surface_temp": 1,
+              "vibration_magnitude": 1,
+              "vibration_trip": 1,
+              "temperature_backup": 1
+            }
+          }
+        ]
+      },
+      "bad_date": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-02-30T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "no_millis": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "bad_uuid": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "a7f3c91e",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "negative_id": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": -1,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "bad_mode": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "backfill",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "missing_uptime": {
+        "schema_version": "2.0",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "empty": {
+        "schema_version": "2.0",
+        "snapshots": []
+      },
+      "version": {
+        "schema_version": 2,
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "device_uptime_ms": 42170,
+            "captured_at": "2026-12-01T10:00:00.000Z",
+            "mode": "live",
+            "readings": {
+              "temperature": 30.3,
+              "humidity": 60.2,
+              "vibration_magnitude": 0.0367
+            }
+          }
+        ]
+      },
+      "legacy": {
+        "node_id": "node_1",
+        "sensor": "temperature",
+        "value": 24.5,
+        "timestamp": "2026-12-01T10:00:00Z"
+      }
+    }
+  }
+}

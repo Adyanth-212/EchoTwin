@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EchoTwin v2 telemetry batch",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "snapshots"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "snapshots": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 100,
+      "items": {
+        "$ref": "#/$defs/snapshot"
+      }
+    }
+  },
+  "$defs": {
+    "accepted": {
+      "type": "object",
+      "required": ["receipt_id"],
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "receipt_status": {
+      "type": "object",
+      "required": ["receipt_id", "snapshots"],
+      "additionalProperties": false,
+      "properties": {
+        "receipt_id": {"$ref": "#/$defs/accepted/properties/receipt_id"},
+        "snapshots": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "required": ["node_id", "boot_id", "sample_id", "status"],
+            "additionalProperties": false,
+            "properties": {
+              "node_id": {"$ref": "#/$defs/snapshot/properties/node_id"},
+              "boot_id": {"$ref": "#/$defs/snapshot/properties/boot_id"},
+              "sample_id": {"$ref": "#/$defs/snapshot/properties/sample_id"},
+              "status": {"enum": ["buffered", "committed", "quarantined", "unknown"]}
+            }
+          }
+        }
+      }
+    },
+    "snapshot": {
+      "title": "Immutable snapshot",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "boot_id",
+        "sample_id",
+        "device_uptime_ms",
+        "captured_at",
+        "mode",
+        "readings"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boot_id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "sample_id": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "device_uptime_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$"
+        },
+        "mode": {
+          "enum": [
+            "live",
+            "replay"
+          ]
+        },
+        "readings": {
+          "type": "object",
+          "maxProperties": 8,
+          "properties": {
+            "aqi": {
+              "type": ["integer", "null"],
+              "minimum": 1,
+              "maximum": 5
+            },
+            "vibration_trip": {
+              "enum": [0, 1, null]
+            }
+          },
+          "propertyNames": {
+            "enum": [
+              "temperature",
+              "humidity",
+              "eco2",
+              "tvoc",
+              "aqi",
+              "surface_temp",
+              "vibration_magnitude",
+              "vibration_trip",
+              "temperature_backup",
+              "humidity_backup"
+            ]
+          },
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": -1.7976931348623157e+308,
+                "maximum": 1.7976931348623157e+308
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
