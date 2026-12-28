@@ -1,0 +1,73 @@
+{
+  "accepted": {
+    "valid": {
+      "accepted": {
+        "receipt_id": "r_01"
+      }
+    },
+    "invalid": {
+      "empty": {
+        "receipt_id": ""
+      },
+      "missing": {}
+    }
+  },
+  "receipt_status": {
+    "valid": {
+      "mixed": {
+        "receipt_id": "r_01",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "status": "committed"
+          },
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 43,
+            "status": "buffered"
+          },
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 44,
+            "status": "quarantined"
+          },
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 45,
+            "status": "unknown"
+          }
+        ]
+      }
+    },
+    "invalid": {
+      "bad_status": {
+        "receipt_id": "r_01",
+        "snapshots": [
+          {
+            "node_id": "node_1",
+            "boot_id": "550e8400-e29b-41d4-a716-446655440000",
+            "sample_id": 42,
+            "status": "stored"
+          }
+        ]
+      },
+      "missing_identity": {
+        "receipt_id": "r_01",
+        "snapshots": [
+          {
+            "status": "committed"
+          }
+        ]
+      },
+      "empty": {
+        "receipt_id": "r_01",
+        "snapshots": []
+      }
+    }
+  }
+}
